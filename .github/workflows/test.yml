@@ -10,12 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python: ["3.9", "3.14"]
+        python: ["3.8", "3.14"]
+    container: python:${{ matrix.python }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
+      - run: git config --global --add safe.directory "*"
       - run: python -m unittest discover tests
       - run: python skills/exam-fast-track/scripts/build.py examples/sleep/course --out examples/sleep
       - name: The pages in the repo are up to date
