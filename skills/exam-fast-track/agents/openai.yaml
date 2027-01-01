@@ -1,0 +1,5 @@
+interface:
+  display_name: "Exam fast track"
+  short_description: "Lectures into study pages"
+  brand_color: "#1b2a52"
+  default_prompt: "Use $exam-fast-track to make study pages from my lecture files."

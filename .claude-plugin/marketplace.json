@@ -1,0 +1,14 @@
+{
+  "name": "exam-fast-track",
+  "owner": { "name": "Imantha Ahangama", "url": "https://github.com/a-Imantha" },
+  "metadata": { "description": "Lectures in, two interactive study pages out." },
+  "plugins": [
+    {
+      "name": "exam-fast-track",
+      "source": "./",
+      "description": "Turns lecture files into a fast track of quiz cards and a study guide with a timed plan, a memory map, simple diagrams and a practice test.",
+      "category": "education",
+      "tags": ["exam", "study", "flashcards", "quiz"]
+    }
+  ]
+}

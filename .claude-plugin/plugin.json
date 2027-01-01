@@ -1,0 +1,10 @@
+{
+  "name": "exam-fast-track",
+  "version": "1.0.0",
+  "description": "Turns lecture files into two interactive study pages for an exam: a fast track of quiz cards, and a study guide with a timed plan, a memory map, simple diagrams and a practice test.",
+  "author": { "name": "Imantha Ahangama", "url": "https://github.com/a-Imantha" },
+  "homepage": "https://github.com/a-Imantha/exam-fast-track",
+  "repository": "https://github.com/a-Imantha/exam-fast-track",
+  "license": "MIT",
+  "keywords": ["exam", "study", "study-guide", "flashcards", "quiz", "revision", "lecture-notes", "memory-map", "education", "students"]
+}

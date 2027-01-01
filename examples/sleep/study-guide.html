@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The science of sleep · study guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="exam-fast-track">
+<style>
+/* IDEA   an exam booklet: ink, one highlighter, one red pen
+   COLOUR ink blue for structure, highlighter yellow for what to remember, red for traps, one colour per part
+   TYPE   the reader's own system font, heavy for headings. No web fonts: the page makes no network calls */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#10151f);--ink:light-dark(#18213a,#e8ecf5);--mut:light-dark(#535d78,#a9b3c9);
+--line:light-dark(#d9deea,#2c3549);--panel:light-dark(#fff,#182030);--soft:light-dark(#f4f6fb,#141b29);
+--band:light-dark(#1b2a52,#131d3a);--link:light-dark(#24418f,#9fb8ff);
+--mark:light-dark(#ffe873,#5f5310);--markink:light-dark(#18213a,#fff6c8);
+--red:light-dark(#b3261e,#ff9a90);--redbg:light-dark(#fdeeec,#3a1b1a);
+--ok:light-dark(#1e7a3c,#7bd394);--okbg:light-dark(#e6f5ea,#16301f);
+--warn:light-dark(#8a5300,#ffc77a);--warnbg:light-dark(#fff3dc,#33260f);
+--sun:#ffd84d;--c:#24418f;
+}
+:root,.part,.stop,.branch{--ct:light-dark(var(--c),color-mix(in oklab,var(--c) 45%,white));--tint:light-dark(color-mix(in oklab,var(--c) 9%,#fff),color-mix(in oklab,var(--c) 24%,#182030))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",Avenir,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.15;letter-spacing:-.012em;margin:0;font-weight:800;text-wrap:balance}
+p{margin:12px 0}a{color:var(--link)}
+mark{background:var(--mark);color:var(--markink);padding:0 .18em;border-radius:3px;font-weight:700}
+code{font:.9em ui-monospace,Menlo,Consolas,monospace;background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:0 .3em}
+pre{overflow-x:auto;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0}pre code{border:0;padding:0;background:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;border-radius:4px}
+.band{padding-block:clamp(26px,4vw,54px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1080px;margin:0 auto}
+.alt{background:var(--soft)}
+/* top */
+.top{background:var(--band);color:#fff}.top a{color:#fff}
+.top h1{font-size:clamp(30px,5vw,48px)}
+.top .sub{margin:10px 0 0;max-width:66ch;color:#d9e1f6}
+.hero{display:grid;grid-template-columns:minmax(200px,320px) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center;margin-top:22px}
+.hero.noscene{grid-template-columns:minmax(0,1fr)}
+.scene svg{display:block;width:100%;max-width:320px;max-height:520px;margin:0 auto;height:auto}
+.scene a{cursor:pointer}.scene a:hover .pin{stroke:var(--sun)}
+.stops{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:9px}
+.stop{display:block;background:#fff;color:#18213a!important;text-decoration:none;border-radius:11px;padding:10px 12px;border-left:7px solid var(--c);line-height:1.35}
+.stop:hover{box-shadow:0 0 0 3px var(--sun)}
+.stop b{display:block;color:var(--c);font-size:15px}.stop i{display:block;font-style:normal;font-weight:700}.stop span{display:block;font-size:14.5px;color:#535d78}
+.meter{margin-top:16px}.bar{height:11px;border-radius:9px;background:#ffffff33;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--sun);transition:width .25s}
+.meter small{font-size:15px;color:#d9e1f6}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}.ctrl .meter{margin:0;flex:1 1 210px}
+.btn{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--link);background:var(--panel);color:var(--link);cursor:pointer}
+.btn[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#18213a}
+.top .btn{border-color:#fff;background:transparent;color:#fff}.top .btn[aria-pressed=true]{border-color:var(--sun);background:var(--sun);color:#18213a}
+nav.scroll{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;gap:2px;overflow-x:auto;padding:4px max(5vw,10px);scrollbar-width:thin}
+nav.scroll a{flex:none;white-space:nowrap;text-decoration:none;font-weight:600;font-size:15.5px;padding:10px 11px;border-radius:8px;color:var(--ink)}nav.scroll a:hover{background:var(--soft)}
+/* plan */
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+h2.plain{font-size:clamp(24px,3vw,31px);margin-bottom:12px}
+.day{list-style:none;padding:0;margin:0}.day li{display:grid;grid-template-columns:106px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.day time{font-weight:700;color:var(--link);font-variant-numeric:tabular-nums}
+.note{color:var(--mut);font-size:16px}
+/* map */
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:18px;align-items:start}
+.branch{background:var(--panel);border:1px solid var(--line);border-top:7px solid var(--c);border-radius:13px;padding:13px 15px}
+.branch>a{font-weight:800;font-size:18px;text-decoration:none;color:var(--ct);display:block;line-height:1.25}.branch>a small{display:block;font-weight:600;font-size:14.5px;color:var(--mut)}
+.branch ul{list-style:none;margin:9px 0 0;padding:0 0 0 13px;border-left:2px solid var(--c)}
+.branch li{padding:5px 0;line-height:1.38}.branch li a{font-weight:700;color:var(--ink);text-decoration:none}.branch li a:hover{text-decoration:underline}
+.cue{display:block;color:var(--mut);font-size:15.5px;border-radius:5px}
+.hidecue .cue{filter:blur(6px);cursor:pointer;user-select:none}.hidecue .cue.open{filter:none}
+/* parts */
+.ptitle{display:flex;gap:15px;align-items:center}.ptitle .no{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:23px}
+.ptitle h2{font-size:clamp(26px,3.8vw,38px)}
+.time{color:var(--mut);margin:8px 0 0}
+.story{font-size:19px;line-height:1.55;max-width:70ch}
+.ask{background:var(--mark);color:var(--markink);border-radius:11px;padding:12px 16px;margin:16px 0}.ask b{display:block}
+.body{max-width:800px}
+.sec{margin-top:34px}.sec h3{font-size:23px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.sec h3 .t{flex:1 1 170px}
+.sec h4{font-size:18.5px;margin:20px 0 6px}
+.sec ul,.sec ol{padding-inline-start:23px;margin:12px 0}.sec li{margin:6px 0}
+.done{font-size:15px;font-weight:600;letter-spacing:0;color:var(--mut);display:inline-flex;gap:7px;align-items:center;min-height:44px;cursor:pointer}
+input[type=checkbox]{width:21px;height:21px;accent-color:var(--ok);margin:0}
+.sec.isdone h3 .t{color:var(--ok)}
+.box2{border-radius:11px;padding:12px 16px;margin:14px 0;border:1px solid var(--line);background:var(--panel)}.box2>b.k{display:block;margin-bottom:2px}.box2 p{margin:4px 0}
+.def{border:2px solid var(--ct);background:var(--tint)}.def>b.k{color:var(--ct)}
+.trap{background:var(--redbg);border-color:var(--red)}.trap>b.k{color:var(--red)}
+.remember{background:var(--okbg);border-color:var(--ok)}.remember>b.k{color:var(--ok)}
+.example{background:var(--soft)}
+.tw{overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;font-size:16.5px;line-height:1.45}
+th{text-align:start;background:var(--tint);color:var(--ct);font-weight:800}th,td{padding:9px 12px;border:1px solid var(--line);vertical-align:top}
+.src{display:none;font-size:13.5px;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-inline-start:5px;white-space:nowrap}.showsrc .src{display:inline-block}
+.check{margin-top:36px;border-top:3px solid var(--ct);padding-top:16px}
+details{border:1px solid var(--line);border-radius:11px;background:var(--panel);margin:9px 0;padding:0 16px}summary{cursor:pointer;font-weight:700;padding:12px 0}details[open]{padding-bottom:10px}details p{margin:0 0 6px}
+/* figures */
+figure{margin:18px 0;padding:18px;border:1px solid var(--line);border-radius:15px;background:var(--panel);container-type:inline-size}
+figcaption{margin-top:13px;color:var(--mut);font-size:16px;line-height:1.45}
+.dg{line-height:1.35}.dg b{display:block}.dg small{display:block;font-size:15px;color:var(--mut)}
+.bx{background:var(--tint);border:2px solid var(--ct);border-radius:11px;padding:10px 12px;text-align:center}
+.bad{background:var(--redbg)!important;border-color:var(--red)!important}.good{background:var(--okbg)!important;border-color:var(--ok)!important}.warn{background:var(--warnbg)!important;border-color:var(--warn)!important}
+.ar{text-align:center;color:var(--ct);font-weight:800;padding:3px 0;font-size:15.5px}.ar::before{content:"↓";display:block;font-size:21px;line-height:1}
+.ar.top::before{display:none}
+.flow .row{display:grid;gap:10px;justify-content:center;grid-template-columns:repeat(var(--n),minmax(0,1fr))}.flow .row.one{grid-template-columns:minmax(0,420px)}
+.steps{display:flex;gap:24px}.steps>.bx{flex:1;position:relative}.steps>.bx+.bx::before{content:"→";position:absolute;inset-inline-start:-23px;top:50%;translate:0 -50%;font-weight:800;color:var(--ct);font-size:20px}
+.num{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;font-size:15px;margin-bottom:4px}
+.steps.long{display:grid;gap:9px}.steps.long>.bx{display:grid;grid-template-columns:34px minmax(0,1fr);text-align:start;align-items:center}.steps.long>.bx+.bx::before{display:none}.steps.long .num{margin:0}
+.loop{position:relative;aspect-ratio:16/10.5}.loop>svg{position:absolute;inset:0;width:100%;height:100%}.loop>.bx{position:absolute;width:30%;translate:-50% -50%;padding:8px 9px}.loop>.mid{position:absolute;left:50%;top:50%;translate:-50% -50%;width:30%;text-align:center;font-weight:800;color:var(--ct);font-size:18px}
+.loop .back{display:none}
+.scale{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:4px}.scale>div{border-top:13px solid var(--k);padding-top:7px;text-align:center}.scale>div:first-child{border-start-start-radius:9px}.scale>div:last-child{border-start-end-radius:9px}.scale em{font-style:normal;font-weight:800;display:block;font-size:18px}
+.split .sb{display:flex;height:58px;border-radius:11px;overflow:hidden;gap:2px}.split .sb div{display:grid;place-items:center;color:#fff;font-weight:800;background:var(--k)}
+.key{list-style:none!important;padding:0!important;margin:12px 0 0!important;display:grid;gap:5px}.key li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:9px;margin:0!important}.key li>i{width:16px;height:16px;border-radius:4px;background:var(--k);margin-top:4px}.key li b{display:inline}.key li small{display:inline}
+.bars{display:grid;gap:11px}.bars .r{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:12px;align-items:center}.bars .tr{display:flex;align-items:center;gap:9px}.bars .tr i{display:block;height:25px;border-radius:0 7px 7px 0;background:var(--c);min-width:3px}.bars .tr i.bad{background:var(--red)!important}.bars .tr i.good{background:var(--ok)!important}.bars .tr i.warn{background:var(--warn)!important}.bars .tr b{white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px}.cols>div{background:var(--tint);border-radius:12px;padding:12px 14px;border:0 solid var(--ct);border-top-width:6px}.cols b{font-size:18px;margin-bottom:5px}.cols ul{margin:0!important;padding-inline-start:19px!important}.cols li{margin:4px 0!important}
+.tl{border-inline-start:4px solid var(--ct);margin-inline-start:8px;display:grid;gap:13px}.tl>div{position:relative;padding-inline-start:22px}.tl>div::before{content:"";position:absolute;inset-inline-start:-10px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--panel);border:4px solid var(--ct)}.tl em{font-style:normal;font-weight:800;color:var(--ct)}
+.pyr{display:grid;gap:5px;justify-items:center}.pyr>div{text-align:center;border-radius:9px;padding:9px 12px;color:#fff;background:var(--k)}.pyr small{color:#fff}
+.stairs{display:flex;gap:6px;align-items:stretch}.stairs>div{flex:1;display:flex;flex-direction:column}.stairs>div::before{content:"";flex:0 0 calc((var(--n) - var(--i))*26px)}.stairs .st{flex:1;background:var(--tint);border-top:7px solid var(--ct);border-radius:9px 9px 0 0;padding:9px 10px;text-align:center}
+.bal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr);gap:12px;align-items:center}.bal .side{border-radius:12px;padding:12px 14px;background:var(--tint)}.bal .side ul{margin:5px 0 0!important;padding-inline-start:19px!important}.bal .side li{margin:3px 0!important}.bal .mid{text-align:center;font-weight:800;font-size:19px;color:var(--ct)}.bal .mid span{display:block;font-size:25px;line-height:1.1}
+.mx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.ax{font-weight:700;font-size:15.5px;color:var(--mut);margin:0 0 7px}
+.hub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr) minmax(0,1fr);gap:20px;align-items:center}.hub .side{display:grid;gap:9px}.hub .bx{position:relative;border-width:1px}.hub .side.l .bx::after,.hub .side.r .bx::after{content:"";position:absolute;top:50%;width:20px;border-top:3px solid var(--ct)}.hub .side.l .bx::after{inset-inline-end:-21px}.hub .side.r .bx::after{inset-inline-start:-21px}.hub .mid{background:var(--c);color:#fff;border-radius:16px;padding:20px 10px;text-align:center;font-weight:800;font-size:19px;align-self:stretch;display:grid;place-items:center}
+.lay{display:grid;gap:4px}.lay>div{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:14px;align-items:center;border-radius:8px;padding:10px 14px;background:color-mix(in oklab,var(--c) var(--p),var(--panel))}.lay small{color:var(--ink)}
+.curve svg{display:block;width:100%;max-width:560px;margin:0 auto;height:auto}.curve text{fill:var(--ink);font-size:14.5px;font-weight:600}
+.raw svg{display:block;width:100%;height:auto;max-width:640px;margin:0 auto}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:19.5px;line-height:1.27}
+.pill{align-self:flex-start;font-weight:700;font-size:14px;padding:2px 11px;border-radius:999px}.must .pill{background:var(--mark);color:var(--markink)}.likely .pill{color:var(--mut);border:1px solid var(--line)}
+.ans ul{margin:0;padding-inline-start:20px}.ans li{margin:4px 0}.ans p{margin:6px 0}.ans .rem{margin:10px 0 0;font-size:16px;border-inline-start:4px solid var(--red);padding-inline-start:10px}
+.known{margin-top:auto;display:flex;gap:8px;align-items:center;font-size:15px;color:var(--mut);cursor:pointer;min-height:44px}.card.isdone{border-color:var(--ok)}
+.quiz .ans{filter:blur(7px);cursor:pointer;user-select:none}.quiz .card.open .ans{filter:none;user-select:auto}
+.tap{display:none;font-size:14.5px;color:var(--mut)}.quiz .card:not(.open) .tap{display:block}
+.onlymust .likely{display:none}.onlynew .card.isdone{display:none}
+/* test */
+.score{position:sticky;top:57px;z-index:3;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 14px;margin:14px 0;font-weight:700}
+.q{margin:24px 0}.q h4{font-size:18.5px;margin:0 0 9px}
+.opts{display:grid;gap:7px}.opts button{font:inherit;text-align:start;padding:10px 15px;min-height:44px;border-radius:11px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}.opts button:not(:disabled):hover{border-color:var(--link)}.opts button:disabled{cursor:default;opacity:1;color:var(--mut)}
+.opts .yes{background:var(--okbg);border-color:var(--ok);color:var(--ink)!important;font-weight:700}.opts .yes::after{content:" ✓"}.opts .no{background:var(--redbg);border-color:var(--red);color:var(--ink)!important}.opts .no::after{content:" ✗"}
+.why{margin:9px 0 0}
+.weak{background:var(--warnbg);border:1px solid var(--warn);border-radius:11px;padding:10px 16px}
+.foot{background:var(--band);color:#d9e1f6;font-size:15.5px}.foot a{color:#fff}
+/* page maker */
+.maker textarea{width:100%;min-height:300px;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:14px;border-radius:12px;border:2px dashed var(--line);background:var(--panel);color:var(--ink)}
+.probs{background:var(--redbg);border:1px solid var(--red);border-radius:11px;padding:10px 16px;margin:14px 0}
+@container (max-width:600px){
+.steps{display:grid;gap:26px}.steps>.bx+.bx::before{content:"↓";top:-24px;inset-inline-start:50%;translate:-50% 0}
+.loop{aspect-ratio:auto;display:grid;gap:26px}.loop>svg{display:none}.loop>.bx,.loop>.mid{position:static!important;width:auto;translate:none}.loop>.bx+.bx{position:relative!important}.loop>.bx+.bx::before{content:"↓";position:absolute;top:-25px;left:50%;translate:-50% 0;font-weight:800;color:var(--ct);font-size:20px}.loop>.bx{left:auto!important;top:auto!important}.loop .back{display:block;text-align:center;font-weight:800;color:var(--ct);margin-top:-16px}.loop>.mid{order:-1}
+.scale{grid-template-columns:minmax(0,1fr)}.scale>div{border-top:0;border-inline-start:13px solid var(--k);padding:5px 0 5px 13px;text-align:start;border-radius:0!important}
+.cols{grid-template-columns:minmax(0,1fr)}.cols.two{grid-template-columns:repeat(2,minmax(0,1fr))}.cols.two>div{padding:10px}
+.stairs{display:grid;gap:6px}.stairs>div::before{display:none}.stairs .st{margin-inline-start:calc((var(--i) - 1)*13px);text-align:start;border-top:0;border-inline-start:7px solid var(--ct);border-radius:0 9px 9px 0}
+.bal,.hub{grid-template-columns:minmax(0,1fr)}.hub .bx::after{display:none}.hub .mid{order:-1;padding:12px}
+.flow .row.many{grid-template-columns:repeat(2,minmax(0,1fr))}.flow .bx{padding:9px 7px}
+.lay>div{grid-template-columns:minmax(0,1fr);gap:0}
+}
+@container (max-width:420px){.cols.two{grid-template-columns:minmax(0,1fr)}.bars .r{grid-template-columns:minmax(0,1fr);gap:3px}}
+@media(max-width:860px){.hero,.facts,.grid{grid-template-columns:minmax(0,1fr)}.scene svg{max-width:270px;max-height:420px}}
+@media(max-width:640px){body{font-size:16.5px}figure{padding:13px}.stops{grid-template-columns:repeat(2,minmax(0,1fr))}.stop{padding:9px 10px}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}table.stack thead{display:none}table.stack tr{border:1px solid var(--line);border-radius:11px;margin:0 0 11px;overflow:hidden}table.stack td{border:0;border-bottom:1px solid var(--line)}table.stack td:last-child{border-bottom:0}table.stack td:first-child{background:var(--tint);font-weight:700}table.stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:14px;font-weight:700;color:var(--mut)}}
+@media print{nav,.ctrl,.btn,.done,.known,.score,.meter{display:none!important}.band{padding:10px 0}.top,.foot{background:none;color:#000}.top .sub{color:#000}.ans,.cue{filter:none!important}.card,figure,.q{break-inside:avoid}details>*{display:block}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>This study page needs JavaScript. Open it in a normal browser.</noscript>
+<script id="course" type="text/plain">
+---
+title: The science of sleep
+course: 4 sample lectures, 48 slides, written for this demo
+lang: en
+hours: 3
+exam: 20 multiple-choice questions and 1 open question, 45 minutes (invented for this demo)
+scene: body
+idea: The whole course sits on one sleeping student. Learn the five places in order. In the exam, walk over the body and the facts come back.
+line: **The eyes** catch the light and set the clock.
+line: **The mouth** drinks coffee, which hides the pressure to sleep.
+line: **The brain** goes through the night in cycles: deep sleep early, REM late.
+line: **The heart** rests, if the night is long enough.
+line: **The throat** closes in sleep apnoea, and other things can break the night too.
+source: L1 = Lecture 1, Two forces
+source: L2 = Lecture 2, The night
+source: L3 = Lecture 3, What sleep gives
+source: L4 = Lecture 4, When sleep goes wrong
+notice: A study aid, not medical advice.
+---
+
+
+# The clock
+place: eyes
+minutes: 30
+from: Lecture 1
+words: two processes, SCN, light, melatonin
+story: Maya has an exam in two weeks. She studies at her laptop until 2:00 and cannot fall asleep. At 7:00 the alarm pulls her out of bed. Her eyes are the reason. Late light tells her clock that it is still day.
+asks: The two-process model. Where the clock is and how light resets it. What melatonin does. Why teenagers go to bed late and why flying east is hard.
+
+::: card must
+What are the two forces that make us sleep?
+- **Process S, pressure:** rises with every hour awake, falls during sleep.
+- **Process C, clock:** a rhythm of about 24 hours.
+- We fall asleep easily when **pressure is high and the clock stops its wake signal**.
+! Borbély, 1982. An open question on sleep can start here.
+:::
+
+::: card must
+Where is the master clock, and how is it reset?
+- In the **SCN**, in the **hypothalamus**, about 20,000 neurons.
+- In the dark it runs at about **24.2 hours**, so it needs a daily reset.
+- **Light** resets it. Cells with **melanopsin** in the retina respond most to blue light, about **480 nm**.
+- Evening light makes the clock **later**. Morning light makes it **earlier**.
+:::
+
+::: card must
+What does melatonin do?
+- Made by the **pineal gland** when it is dark.
+- Rises about **2 hours before** the usual bedtime. Light stops it.
+- It is a signal that says "it is night", not a strong sleeping pill.
+:::
+
+::: card likely
+Why is flying east harder than flying west?
+- The clock runs a little **longer** than 24 hours, so a longer day is easy.
+- Going east the day must get **shorter**.
+- Recovery takes about **1 day per time zone**.
+:::
+
+## What sleep is
+cue: still, little response, own brain waves, can be woken
+::: def
+**Sleep** is a state of little movement and little response, with its own brain waves. It is **reversible**: a sleeper can be woken. A person in a coma cannot. [[L1:3]]
+:::
+
+## Two forces decide when you sleep
+short: Two forces
+cue: S = pressure, C = clock (Borbély 1982)
+Borbély put it in one picture in 1982, the **two-process model**. [[L1:4]]
+
+::: curve
+x: one day and night
+y: strength
+ticks: 7 = 7:00; 15 = 15:00; 23 = 23:00; 31 = 7:00
+line Sleep pressure (S) = 7,12 11,38 15,58 19,75 23,90 27,42 31,12
+line Wake signal of the clock (C) = 7,40 11,58 15,62 19,82 21,86 23,62 27,20 31,40
+zone 23 to 31 = Sleep
+mark 23,90 = The gate opens: pressure is at its top while the wake signal drops
+caption: Pressure climbs all day. The clock holds you awake in the evening, then lets go. Sleep comes easily when both agree. The curves show the idea, not measured values.
+:::
+
+- **Process S** rises with every hour awake and falls during sleep.
+- **Process C** is a rhythm of about 24 hours. It does not care how tired you are.
+
+::: trap
+A tired person can still lie awake. High pressure is not enough if the clock still sends its wake signal.
+:::
+
+## The master clock
+cue: SCN, hypothalamus, 20,000 neurons, 24.2 hours
+- The clock is the **suprachiasmatic nucleus (SCN)** in the **hypothalamus**, about ==20,000 neurons==. [[L1:7]]
+- Left in the dark it runs at about ==24.2 hours==. Without a daily reset we would drift later and later.
+
+## Light resets it
+cue: melanopsin, blue 480 nm, straight to the SCN; melatonin says "night"
+::: flow fast
+Light reaches the eye: blue light works best, about 480 nm
+Melanopsin cells in the retina
+SCN: the master clock
+> light: stop. dark: go.
+Pineal gland: makes melatonin in the dark
+caption: The path from light to melatonin. An exam likes to remove one box and ask what happens.
+:::
+
+- **Evening light** makes the clock later. **Morning light** makes it earlier. [[L1:8]]
+- **Melatonin** rises about ==2 hours before== the usual bedtime. Light stops it. [[L1:9]]
+- **Core temperature** is lowest about ==2 hours before== the usual wake time. We fall asleep as it goes down. [[L1:10]]
+
+## Clocks differ
+cue: teenagers up to 2 hours later; 1 day per time zone; east is harder
+- **Teenagers** have a later clock, by up to ==2 hours==. An early school start cuts their night. [[L1:11]]
+- **Jet lag** takes about ==1 day per time zone==. East is harder, because the day must get shorter.
+
+::: check
+Q: What resets the SCN every morning?
+A: Light, through melanopsin cells in the retina.
+Q: Maya looks at a bright screen at 1:00. What happens to her clock?
+A: It moves later, and melatonin stops.
+Q: Name the two processes and what each one does.
+A: S is pressure that builds up while awake. C is the clock, a rhythm of about 24 hours.
+:::
+
+
+# The pressure
+place: mouth
+label: The mouth
+minutes: 25
+from: Lectures 1 and 3
+words: adenosine, caffeine, sleep debt
+story: At 16:00 Maya drinks a big coffee. The tiredness goes away. It has not been paid back, only hidden. At night half of the coffee is still working.
+asks: What adenosine is. How caffeine works, with a half-life calculation. What 14 short nights do. Why we do not notice our own sleep debt.
+
+::: card must
+How does caffeine keep you awake?
+- **Adenosine** builds up while we are awake and makes us sleepy.
+- Caffeine **blocks its receptor**. It does not remove the adenosine.
+- Half-life about **5 hours** (2 to 10). 200 mg at 16:00 leaves **100 mg at 21:00** and 50 mg at 02:00.
+:::
+
+::: card must
+What did the sleep debt study of Van Dongen (2003) show?
+- **6 hours** a night for **14 days** = as slow as after **1 night** without sleep.
+- **4 hours** a night for 14 days = as slow as after **2 nights** without sleep.
+- The people **did not notice** how slow they had become.
+:::
+
+::: card likely
+How long awake equals being drunk?
+- **17 to 19 hours** awake is like a blood alcohol of **0.05%**.
+- **24 hours** awake is like **0.10%**.
+:::
+
+## Adenosine builds the pressure
+short: Adenosine
+cue: what is left of ATP; builds up awake, cleared by sleep
+- Brain cells run on ATP. **Adenosine** is what is left over, and it builds up while we are awake. [[L1:5]]
+- It slows the wake centres, so we feel sleepy. **Sleep clears it.**
+- This is **process S** in chemical form.
+
+## Coffee hides it
+cue: blocks the receptor; half-life 5 hours; 200, 100, 50
+::: def
+**Caffeine** sits in the adenosine receptor and blocks it. The adenosine is still there. When the caffeine leaves, the sleepiness comes back. [[L1:6]]
+:::
+
+::: bars
+200 mg = 16:00: Maya's big coffee
+100 mg = 21:00: after one half-life
+50 mg = 02:00: after two half-lives
+caption: The half-life is about 5 hours, but it can be 2 or 10 in different people. At 21:00 she still has one normal cup in her blood.
+:::
+
+## Sleep debt adds up
+cue: 6 h × 14 days = 1 lost night; 4 h × 14 days = 2; nobody notices
+Van Dongen (2003) let people sleep too little for two weeks and measured their reactions every day. [[L3:8]]
+
+::: versus fast
+~ 6 hours a night: 14 days long; as slow as after 1 night without sleep; felt almost normal
+! 4 hours a night: 14 days long; as slow as after 2 nights without sleep; also felt better than they were
+caption: The debt grows every day. The feeling of being tired does not grow with it.
+:::
+
+::: remember
+We are bad judges of our own sleep debt.
+:::
+
+## Awake like drunk
+cue: 17–19 h = 0.05%; 24 h = 0.10%
+- ==17 to 19 hours== awake slows the brain like a blood alcohol of ==0.05%==. [[L3:9]]
+- ==24 hours== awake is like ==0.10%==.
+- Maya got up at 7:00. At 2:00 she has been awake for 19 hours.
+
+::: check
+Q: Does caffeine lower adenosine?
+A: No. It blocks the receptor. Only sleep clears adenosine.
+Q: 200 mg at 16:00. How much is left at 21:00?
+A: About 100 mg, because the half-life is about 5 hours.
+Q: Why is sleep debt dangerous on the road?
+A: People are as slow as after a lost night, and they do not notice it.
+:::
+
+
+# The night
+place: brain
+minutes: 40
+from: Lecture 2
+words: stages, waves, 90-minute cycles
+story: Maya finally sleeps. Her brain does not switch off. It goes down into deep sleep, comes up to dream, and does it again four or five times. What she gets depends on which hours she keeps.
+asks: The stages with their brain waves. The share of each stage. How cycles change through the night. N3 against REM, a classic. What is lost when the alarm rings early.
+
+::: card must
+Name the sleep stages with their brain waves
+- **Awake, eyes closed:** alpha, 8–13 Hz.
+- **N1:** theta, 4–7 Hz. A few minutes.
+- **N2:** **spindles** (11–16 Hz) and **K-complexes**.
+- **N3:** **slow waves**, 0.5–2 Hz, in at least 20% of a 30-second page.
+- **REM:** fast low waves, rapid eye movements, **no muscle tone**.
+:::
+
+::: card must
+How is the night built?
+- One cycle = about **90 minutes**. A night has **4 to 6**.
+- **Deep sleep fills the first third. REM fills the last third.**
+- First REM after about 90 minutes, **10 minutes** long. Later ones 30 minutes or more.
+! Short night with an early alarm: you lose mostly REM.
+:::
+
+::: card must
+Compare N3 and REM
+- **N3:** slow waves, hardest to wake, growth hormone, early in the night.
+- **REM:** brain looks awake, vivid dreams, muscles off, late in the night.
+- REM was found in **1953** by Aserinsky and Kleitman.
+:::
+
+::: card likely
+What share of the night is each stage?
+- N1 **5%** · N2 **50%** · N3 **20%** · REM **25%** (young adult).
+- A newborn has about **50% REM**. Deep sleep falls with age.
+:::
+
+::: card likely
+Why is a 20-minute nap better than a 60-minute nap?
+- It ends **before N3**.
+- Waking from N3 gives **sleep inertia**: slow and confused for 15 to 30 minutes.
+:::
+
+## How sleep is measured
+short: Measuring
+cue: EEG brain, EOG eyes, EMG muscle
+::: def
+**Polysomnography** is a night recording. **EEG** = brain waves, **EOG** = eye movements, **EMG** = muscle tone. Breathing, heart rate and oxygen are added. [[L2:3]]
+:::
+
+## The stages
+cue: alpha, theta, spindles, slow waves, REM
+| Stage | Brain waves | What to remember |
+|---|---|---|
+| Awake, eyes closed | alpha, 8–13 Hz | relaxed |
+| **N1** | theta, 4–7 Hz | light sleep, a few minutes |
+| **N2** | spindles (11–16 Hz), K-complexes | half of the night |
+| **N3** | slow waves, 0.5–2 Hz, in at least 20% of a page | deep sleep, hardest to wake |
+| **REM** | fast and low, like awake | dreams, eyes move, muscles off |
+
+- One "page" is ==30 seconds== of recording. [[L2:5]]
+- In REM the muscles are switched off. This is called **atonia**. The eyes and the breathing muscle still work. [[L2:6]]
+
+## How much of each
+cue: 5, 50, 20, 25
+::: split fast
+5% = N1
+50% = N2: the biggest share
+20% = N3, deep sleep
+25% = REM
+caption: A young adult's night. Say it as a phone number: 5, 50, 20, 25. [[L2:7]]
+:::
+
+## Ninety minutes, again and again
+short: The cycle
+cue: 90 minutes × 4 to 6; deep early, REM late
+One cycle takes about ==90 minutes==. A night has ==4 to 6== of them, and no two are the same.
+
+::: flow
+Falling asleep: N1, a few minutes
+First third of the night: mostly deep sleep (N3)
+Middle: more N2, REM grows
+Last third: mostly REM, 30 minutes or more at a time
+caption: The first REM comes after about 90 minutes and lasts only 10. An alarm two hours early cuts mostly REM. [[L2:8]]
+:::
+
+::: trap
+Going to bed late does not move REM by the same amount. The clock sets REM time, so a late and short night still loses REM in the morning. [[L2:9]]
+:::
+
+## N3 against REM
+short: N3 or REM?
+cue: slow, early, growth hormone / fast, late, dreams
+::: versus
+N3, deep sleep: slow waves; first third; hardest to wake; growth hormone; sleepwalking starts here
+REM sleep: brain looks awake; last third; vivid dreams; muscles off; found in 1953
+caption: The favourite comparison of this lecture. Learn it as early and late. [[L2:5]] [[L2:6]]
+:::
+
+## Waking up, and growing old
+short: Waking and age
+cue: inertia 15–30 min; nap 20 min; newborn 50% REM
+- **Sleep inertia:** waking from N3 leaves a person slow and confused, usually for ==15 to 30 minutes==. [[L2:10]]
+- A nap of ==20 minutes== ends before N3.
+- A newborn has about ==50% REM==. Deep sleep falls steadily with age. [[L2:11]]
+
+::: check
+Q: Which stage has spindles and K-complexes?
+A: N2.
+Q: Maya sleeps from 2:00 to 7:00 instead of 23:00 to 7:00. What does she mostly lose?
+A: REM, because it fills the end of the night and the clock sets its time. She also gets fewer cycles.
+Q: Why do we not act out our dreams?
+A: In REM the muscles are switched off (atonia).
+:::
+
+
+# What sleep gives
+place: heart
+minutes: 30
+from: Lecture 3
+words: hours, memory, hormones, defence
+story: After ten short nights Maya is hungry all day, catches a cold and forgets what she read. Nothing is broken. She is missing what a full night does for the body.
+asks: Hours of sleep by age. Memory in N3 and REM. Leptin and ghrelin after short nights. Blood pressure at night. What is proven and what is only a link.
+
+::: card must
+How much sleep do people need?
+- Adult (18–64): **7–9 hours**. Over 65: 7–8.
+- Teenager (14–17): **8–10**. School age (6–13): 9–11.
+- Newborn: **14–17**.
+:::
+
+::: card must
+What does sleep do for memory?
+- **Deep sleep (N3)** replays **facts** from the hippocampus to the cortex.
+- **N2 spindles and REM** help **skills**. REM also works on emotional memory.
+- So sleep after learning is part of learning.
+:::
+
+::: card must
+Why do short nights make us hungry?
+- Two nights of 4 hours: **leptin −18%**, **ghrelin +28%** (Spiegel, 2004).
+- Leptin says "full". Ghrelin says "hungry".
+:::
+
+::: card likely
+What should blood pressure do at night?
+- It should **fall by 10–20%**.
+- No fall means a higher heart risk.
+- Short sleep goes with high blood pressure, type 2 diabetes and obesity. That is a **link, not proof of cause**.
+:::
+
+::: card likely
+Does sleep protect from a cold?
+- Under 6 hours: caught a cold **4.2 times** as often as people sleeping over 7 hours (Prather, 2015).
+:::
+
+## How much is enough
+cue: adults 7–9, teenagers 8–10, newborn 14–17
+::: scale
+14–17 h = Newborn
+9–11 h = School age: 6 to 13 years
+8–10 h = Teenager: 14 to 17
+7–9 h = Adult: 18 to 64
+7–8 h = Over 65
+caption: The need falls with age, but less than people think. An adult on 6 hours is below the range. [[L3:3]]
+:::
+
+## Memory
+cue: N3 = facts, N2 and REM = skills
+- **Deep sleep (N3)** replays facts. They move from the **hippocampus** to the **cortex**. [[L3:4]]
+- **N2 spindles and REM** help skills, such as playing the piano. REM also works on **emotional memory**.
+
+::: remember
+Sleep before learning makes room. Sleep after learning makes it stay.
+:::
+
+## Hormones
+cue: growth hormone first; leptin −18, ghrelin +28
+- **Growth hormone** has its biggest peak in the first deep sleep. **Cortisol** is lowest around midnight and highest around waking. [[L3:5]]
+
+::: balance fast
+center: Hunger
+up: After two nights of 4 hours: ghrelin +28%; leptin −18%; more hunger
+down: After full nights: leptin says "full"; ghrelin stays low
+caption: Leptin stops eating, ghrelin starts it. Short sleep pushes both the wrong way (Spiegel, 2004).
+:::
+
+## Defence and cleaning
+cue: colds × 4.2; mice: space +60%, debated in humans
+- People who slept **under 6 hours** caught a cold ==4.2 times== as often as people who slept over 7 (Prather, 2015). [[L3:7]]
+- In **mice** the space between brain cells grows by about ==60%== in sleep, and waste is washed out. In humans this is still debated. [[L3:6]]
+
+::: trap
+The cleaning result comes from mice. Do not write that it is proven in people.
+:::
+
+## Heart and metabolism
+short: Heart
+cue: pressure falls 10–20% at night; link, not cause
+- Blood pressure should fall ==10–20%== at night. No fall means a higher heart risk. [[L3:10]]
+- Short sleep goes together with high blood pressure, type 2 diabetes and obesity. This is a **link**, not proof that one causes the other.
+
+::: check
+Q: Which stage moves facts to the cortex?
+A: N3, deep sleep.
+Q: What happens to leptin and ghrelin after two short nights?
+A: Leptin falls by 18%, ghrelin rises by 28%. Hunger grows.
+Q: Is short sleep proven to cause diabetes?
+A: The slides show a link, not proof of cause.
+:::
+
+
+# When sleep breaks
+place: throat
+minutes: 40
+from: Lecture 4
+words: insomnia, apnoea, narcolepsy, legs
+story: Maya's father snores, stops breathing and wakes with a gasp. He is tired all day. Maya lies awake because she is afraid of lying awake. Two people, two problems, two different treatments.
+asks: The definition of chronic insomnia and its first treatment. AHI limits. The apnoea loop. Cataplexy and orexin. Sleepwalking against REM behaviour disorder. Which test fits which problem.
+
+::: card must
+Define chronic insomnia and name the first treatment
+- Trouble falling or staying asleep, with problems in the day, **although there is enough time to sleep**.
+- At least **3 nights a week for at least 3 months**.
+- First choice: **CBT-I**. Pills are second choice and short.
+:::
+
+::: card must
+What are the AHI limits in sleep apnoea?
+- AHI = stops and shallow breaths **per hour**. A stop lasts at least **10 seconds**.
+- Under 5 normal · **5–14 mild · 15–29 moderate · 30 or more severe**.
+! Learn 5, 15, 30.
+:::
+
+::: card must
+How does obstructive apnoea work, and how is it treated?
+- Sleep → throat relaxes → airway closes → oxygen falls → short waking → airway opens → sleep again.
+- Risk: obesity, thick neck, men, age, alcohol in the evening.
+- First choice: **CPAP**, air pressure through a mask.
+:::
+
+::: card must
+What is narcolepsy type 1?
+- The brain loses the cells that make **orexin** (hypocretin).
+- Sleep attacks and **cataplexy**: sudden weakness when laughing or surprised.
+- **MSLT:** asleep within **8 minutes** on average, early REM in at least **2 naps**.
+:::
+
+::: card likely
+Sleepwalking or REM behaviour disorder?
+- **Sleepwalking:** from **N3**, first third of the night, no memory of it.
+- **REM behaviour disorder:** muscles not switched off, acts out dreams, **last third**. Can come years before **Parkinson's**.
+:::
+
+::: card likely
+What are restless legs, and what do you check?
+- An urge to move the legs, **worse at rest and in the evening**, better with movement.
+- Check iron: **ferritin**.
+:::
+
+## Insomnia
+cue: 3 nights, 3 months, enough time to sleep; 10% of adults
+::: def
+**Insomnia** is trouble falling or staying asleep, with problems in the day, although there is enough time to sleep. **Chronic** = at least 3 nights a week for at least 3 months. About 10% of adults have it. [[L4:3]]
+:::
+
+The **3 P model** explains why one bad week becomes a bad year. [[L4:4]]
+
+::: steps
+Predisposing: a worrier, a light sleeper
+Precipitating: an exam, a loss, an illness
+! Perpetuating: long hours in bed, naps, fear of not sleeping
+caption: The exam passes, but the third P stays. That is the part the treatment works on.
+:::
+
+## Treating insomnia
+cue: CBT-I first; less time in bed; pills second and short
+- **CBT-I** is the first choice. It is a talking and training therapy. [[L4:5]]
+- Its parts: less time in bed, bed only for sleep, calmer thoughts, relaxation.
+- **Sleeping pills** are second choice and only for a short time.
+
+::: trap
+Less time in bed sounds wrong for a person who sleeps badly. It works because it raises sleep pressure, process S from part 1.
+:::
+
+## Sleep apnoea
+cue: throat closes, 10 seconds; AHI 5, 15, 30
+::: scale
++ under 5 = Normal
+~ 5–14 = Mild
+~ 15–29 = Moderate
+! 30 or more = Severe
+caption: AHI counts the stops and shallow breaths per hour of sleep. One stop lasts at least 10 seconds. [[L4:6]]
+:::
+
+::: loop fast
+center: All night long
+He falls asleep
+Throat muscles relax
+! Airway closes
+! Oxygen falls
+A short waking
+Airway opens
+caption: He does not remember the wakings. He only knows that he is tired. [[L4:7]]
+:::
+
+- **Signs:** loud snoring, gasps, sleepiness in the day.
+- **Risk:** obesity, a thick neck, being a man, age, alcohol in the evening. [[L4:8]]
+- **First choice: CPAP**, a mask that holds the throat open with air pressure. Also weight loss, a mouth device, sleeping on the side.
+
+## Narcolepsy
+cue: orexin lost; cataplexy when laughing; MSLT 8 minutes, 2 naps
+- **Type 1** = the brain loses the cells that make **orexin**, also called hypocretin. [[L4:9]]
+- **Cataplexy** is sudden weakness when laughing or surprised. The person stays awake.
+- **MSLT** (nap test): asleep within ==8 minutes== on average, and REM starts early in at least ==2 naps==.
+
+## Legs and night behaviour
+cue: legs: rest, evening, ferritin; N3 walks, REM acts
+- **Restless legs:** an urge to move, worse at rest and in the evening, better with movement. Check **ferritin**, the iron store. [[L4:10]]
+
+::: versus
+Sleepwalking: from N3; first third of the night; no memory of it
+REM behaviour disorder: from REM; last third; acts out dreams; can come years before Parkinson's disease
+caption: Ask when in the night it happens. Early points to N3, late points to REM. [[L4:11]]
+:::
+
+## Which test
+cue: diary, night recording, night plus MSLT
+| Problem | Test |
+|---|---|
+| Insomnia | sleep diary for 2 weeks |
+| Sleep apnoea | night recording |
+| Narcolepsy | night recording plus MSLT |
+
+Tests: [[L4:12]]
+
+::: check
+Q: An AHI of 22 means what?
+A: Moderate sleep apnoea (15–29).
+Q: First treatment for chronic insomnia? And for sleep apnoea?
+A: CBT-I for insomnia. CPAP for apnoea.
+Q: A man shouts and kicks at 5:00 and remembers a dream. What is it, and why does it matter?
+A: REM behaviour disorder. It can come years before Parkinson's disease.
+:::
+
+
+# Final review
+type: review
+minutes: 15
+story: Two weeks later Maya sleeps from 23:00 to 7:00 and her father has his mask. Now test yourself in the form of the exam.
+
+## Numbers worth memorising
+| Topic | Number |
+|---|---|
+| Clock in the dark | 24.2 hours |
+| Caffeine half-life | 5 hours |
+| Sleep cycle | 90 minutes, 4 to 6 a night |
+| Stages N1, N2, N3, REM | 5, 50, 20, 25% |
+| Adult need | 7–9 hours |
+| Sleep debt | 6 hours × 14 days = 1 lost night |
+| Leptin, ghrelin | −18%, +28% |
+| Night fall of blood pressure | 10–20% |
+| Chronic insomnia | 3 nights a week, 3 months |
+| AHI | 5, 15, 30 |
+| MSLT | 8 minutes, 2 naps |
+
+## Look-alikes
+| This | is not this |
+|---|---|
+| **Process S:** pressure, adenosine | **Process C:** clock, SCN |
+| **Spindles:** N2 | **Slow waves:** N3 |
+| **Leptin:** full | **Ghrelin:** hungry |
+| **Cataplexy:** weak but awake | **Sleep attack:** asleep |
+| **Sleepwalking:** N3, early | **REM behaviour disorder:** REM, late |
+
+::: mcq 1
+What does process S in the two-process model describe?
+* Pressure that builds up while awake
+- The daily rhythm of the SCN
+- The signal from the pineal gland
+- The fall of body temperature
+why: S is sleep pressure. The SCN rhythm is process C.
+:::
+::: mcq 1
+Light late in the evening moves the body clock
+- earlier
+* later
+- not at all
+- by exactly one hour
+why: Evening light tells the SCN that the day is longer. Morning light does the opposite.
+:::
+::: mcq 1
+Which cells send the light signal to the SCN?
+- Cones for red light
+- Cells of the pineal gland
+* Retinal cells with melanopsin
+- Neurons that make orexin
+why: They respond most to blue light, about 480 nm, and signal straight to the SCN.
+:::
+::: mcq 2
+Caffeine keeps us awake because it
+- breaks down adenosine
+- makes more ATP
+- raises melatonin
+* blocks the adenosine receptor
+why: The adenosine stays. Only sleep clears it.
+:::
+::: mcq 2
+Someone drinks 200 mg of caffeine at 16:00. How much is left at 02:00?
+- 100 mg
+* 50 mg
+- 25 mg
+- 0 mg
+why: Ten hours are two half-lives of 5 hours: 200, 100, 50.
+:::
+::: mcq 2
+After 14 nights of 6 hours, people in the Van Dongen study
+- were as fast as on day 1
+- slept longer without trying
+* were as slow as after one night without sleep
+- felt much worse than they performed
+why: The debt added up every day, and they did not notice how slow they were.
+:::
+::: mcq 3
+K-complexes and spindles are typical of
+- N1
+* N2
+- N3
+- REM
+why: N2 is also half of the night.
+:::
+::: mcq 3
+A student sets the alarm two hours earlier than usual. She loses mostly
+- N1
+- N3
+* REM
+- alpha waves
+why: REM fills the last third of the night. Deep sleep is already done.
+:::
+::: mcq 3
+Which pair is right?
+- N3 and vivid dreams
+- REM and slow waves
+* N3 and growth hormone
+- N1 and no muscle tone
+why: Growth hormone peaks in the first deep sleep. Dreams and atonia belong to REM.
+:::
+::: mcq 4
+After two nights of 4 hours
+- leptin rises and ghrelin falls
+* leptin falls and ghrelin rises
+- both hormones rise
+- neither one changes
+why: Leptin fell by 18% and ghrelin rose by 28%, so people were hungrier.
+:::
+::: mcq 4
+Which result comes from mice and is still debated in humans?
+* More space between brain cells during sleep
+- More colds after short nights
+- Slower reactions after 14 short nights
+- Lower blood pressure at night
+why: The 60% growth was measured in mice by Xie in 2013.
+:::
+::: mcq 5
+A man has an AHI of 34. This is
+- normal
+- mild apnoea
+- moderate apnoea
+* severe apnoea
+why: The limits are 5, 15 and 30.
+:::
+::: mcq 5
+What is the first choice for chronic insomnia?
+- A sleeping pill for 6 months
+* CBT-I
+- CPAP
+- Melatonin in the morning
+why: Pills are second choice and short. CPAP is for apnoea.
+:::
+::: mcq 5
+Sudden weakness while laughing points to
+- restless legs
+- sleep apnoea
+- insomnia
+* narcolepsy type 1
+why: This is cataplexy. The cells that make orexin are lost.
+:::
+::: open 1
+Explain why a student who studies with a bright screen until 2:00 sleeps badly, and what she can change.
+- Start with the two-process model: pressure and clock must agree.
+- Evening light → melanopsin → SCN → later clock, and melatonin stops.
+- Afternoon coffee blocks adenosine; half is left after 5 hours.
+- An early alarm cuts REM, and the debt adds up without being noticed.
+- Change: less light in the evening, light in the morning, no late coffee, the same wake time, 7–9 hours.
+:::
+::: open 5
+Describe obstructive sleep apnoea: how it works, how it is graded and how it is treated.
+- Define it: the throat closes again and again, each stop at least 10 seconds.
+- Walk through the loop, from relaxed muscles to the short waking.
+- Grade it with the AHI: 5, 15, 30.
+- Name the risks: obesity, thick neck, men, age, alcohol.
+- Treat it: CPAP first, then weight loss, mouth device, side sleeping.
+:::
+</script>
+<script id="options" type="application/json">{"view": "guide", "fast": "fast-track.html", "guide": "study-guide.html"}</script>
+<script>
+(()=>{"use strict";
+const SHELL="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
+const REPO="https://github.com/a-Imantha/exam-fast-track";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const COL=["#1f6f8b","#2b7a3f","#4a56a6","#a65a00","#b83a26","#7a5400","#a81e4d","#6b3fa0","#4d5b66","#0f6b5c"];
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const slug=s=>s.toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}]+/gu,"-").replace(/^-|-$/g,"").slice(0,60)||"x";
+
+/* ---------- inline text ---------- */
+function inl(s){
+  const keep=[],hold=h=>{keep.push(h);return "\u0001"+(keep.length-1)+"\u0001"};
+  s=s.replace(/`([^`]+)`/g,(_,c)=>hold("<code>"+esc(c)+"</code>"));
+  s=s.replace(/\s?\[\[([^\]]+)\]\]/g,(_,r)=>hold('<span class="src">'+esc(r.replace(/:/g," · "))+"</span>"));
+  s=esc(s).replace(/&lt;(\/?(?:sub|sup|b|i)|br ?\/?)&gt;/g,"<$1>");
+  s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|#[\w-]+)\)/g,(_,t,u)=>`<a href="${u}">${t}</a>`);
+  s=s.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/==(.+?)==/g,"<mark>$1</mark>");
+  s=s.replace(/(^|[^\w*])\*(?!\s)([^*]+?)\*(?![\w*])/g,"$1<i>$2</i>");
+  s=s.replace(/~([^~\s]{1,10})~/g,"<sub>$1</sub>").replace(/\^([^^\s]{1,10})\^/g,"<sup>$1</sup>");
+  return s.replace(/\u0001(\d+)\u0001/g,(_,n)=>keep[n]);
+}
+const plain=s=>s.replace(/\[\[[^\]]+\]\]/g,"").replace(/[*=`]/g,"").trim();
+
+/* ---------- diagrams: every item is "Title: detail", with ! + ~ in front for bad, good, caution ---------- */
+const item=s=>{let tone="";const m=s.match(/^([!+~])\s+(.*)$/);if(m){tone={"!":"bad","+":"good","~":"warn"}[m[1]];s=m[2]}
+  const k=s.search(/:\s/);return k>0?{tone,t:s.slice(0,k),d:s.slice(k+1).trim()}:{tone,t:s,d:""}};
+const two=o=>`<b>${inl(o.t)}</b>${o.d?`<small>${inl(o.d)}</small>`:""}`;
+const lead=s=>{const k=s.indexOf(" = ");return k<0?{v:"",...item(s)}:{v:s.slice(0,k).trim().replace(/^([!+~])\s+/,""),...item((/^[!+~]\s/.test(s)?s[0]+" ":"")+s.slice(k+3).trim())}};
+const shade=(i,n)=>`color-mix(in oklab,var(--c) ${Math.round(100-i*(58/Math.max(1,n-1)))}%,#1b2a52)`;
+let CUR=0;const cat=i=>COL[(CUR+i)%10];
+const tones={bad:"var(--red)",good:"var(--ok)",warn:"var(--warn)"};
+const list=s=>"<ul>"+s.split(/;\s+/).filter(Boolean).map(x=>`<li>${inl(x.replace(/;$/,""))}</li>`).join("")+"</ul>";
+const nums=s=>s.trim().split(/\s+/).map(p=>p.split(",").map(Number)).filter(p=>p.length===2&&p.every(isFinite));
+const DG={
+flow(L){let h="",first=true;for(const s of L){if(s.startsWith("> ")){h+=`<div class="ar" data-l>${inl(s.slice(2))}</div>`;first=true;continue}
+    if(!first)h+='<div class="ar"></div>';first=false;const b=s.split(/\s\|\s/).map(item);
+    h+=`<div class="row ${b.length<2?"one":b.length>3?"many":""}" style="--n:${b.length}">`+b.map(o=>`<div class="bx ${o.tone}">${two(o)}</div>`).join("")+"</div>"}return h},
+steps(L){return L.map(item).map((o,i)=>`<div class="bx ${o.tone}"><span class="num">${i+1}</span><div>${two(o)}</div></div>`).join("")},
+loop(L,o){const n=L.length,a=i=>-Math.PI/2+i*2*Math.PI/n,pt=(t,r=1)=>[50+36*r*Math.cos(t),50+38*r*Math.sin(t)];
+  let p="";for(let i=0;i<n;i++){const t=a(i)+Math.PI/n,[x,y]=pt(t),d=Math.atan2(38*Math.cos(t)*10.5,-36*Math.sin(t)*16)*180/Math.PI;p+=`<path d="M-9,-8 L8,0 L-9,8 z" fill="var(--ct)" transform="translate(${x*6.4} ${y*4.2}) rotate(${d})"/>`}
+  return `<svg viewBox="0 0 640 420" aria-hidden="true"><ellipse cx="320" cy="210" rx="230" ry="160" fill="none" stroke="var(--ct)" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>${p}</svg>`+(o.center?`<div class="mid">${inl(o.center)}</div>`:"")+L.map(item).map((x,i)=>{const[l,t]=pt(a(i));return `<div class="bx ${x.tone}" style="left:${l.toFixed(1)}%;top:${t.toFixed(1)}%">${two(x)}</div>`}).join("")+'<div class="back">↺</div>'},
+scale(L){return L.map(lead).map((o,i,A)=>`<div style="--k:${tones[o.tone]||`color-mix(in oklab,var(--c) ${Math.round(34+66*i/Math.max(1,A.length-1))}%,var(--panel))`}"><em>${inl(o.v)}</em>${two(o)}</div>`).join("")},
+split(L){const A=L.map(lead).map(o=>({...o,n:parseFloat(o.v.replace(",","."))||0})),S=A.reduce((s,o)=>s+o.n,0)||1;
+  return '<div class="sb">'+A.map((o,i)=>`<div style="--k:${tones[o.tone]||cat(i)};flex:${o.n}">${o.n/S>=.09?esc(o.v):""}</div>`).join("")+'</div><ul class="key">'+A.map((o,i)=>`<li><i style="--k:${tones[o.tone]||cat(i)}"></i><span><b>${esc(o.v)} ${inl(o.t)}</b>${o.d?`<small>. ${inl(o.d)}</small>`:""}</span></li>`).join("")+"</ul>"},
+bars(L,o){const A=L.map(lead).map(x=>({...x,n:Math.abs(parseFloat(x.v.replace(/[−–]/,"-").replace(",",".")))||0})),M=parseFloat(o.max)||Math.max(...A.map(x=>x.n))||1;
+  return A.map(x=>`<div class="r"><div>${two(x)}</div><div class="tr"><i class="${x.tone}" style="width:${(x.n/M*78).toFixed(1)}%"></i><b>${inl(x.v)}</b></div></div>`).join("")},
+versus(L){return L.map(item).map(o=>`<div class="${o.tone}"><b>${inl(o.t)}</b>${list(o.d)}</div>`).join("")},
+timeline(L){return L.map(lead).map(o=>`<div><em>${inl(o.v)}</em>${two(o)}</div>`).join("")},
+pyramid(L){const n=L.length;return L.map(item).map((o,i)=>`<div style="--k:${tones[o.tone]||shade(i,n)};width:${Math.round(44+56*i/Math.max(1,n-1))}%">${two(o)}</div>`).join("")},
+stairs(L){const n=L.length;return L.map(item).map((o,i)=>`<div style="--i:${i+1};--n:${n}"><div class="st ${o.tone}">${two(o)}</div></div>`).join("")},
+balance(L,o){const s=(v,c)=>{const x=item(v||"");return `<div class="side ${c}"><b>${inl(x.t)}</b>${list(x.d)}</div>`};return s(o.up,"bad")+`<div class="mid"><span>↑</span>${inl(o.center||"")}<span>↓</span></div>`+s(o.down,"good")},
+matrix(L,o){return `${o.y?`<p class="ax">↕ ${inl(o.y)}</p>`:""}<div class="mx">${L.map(item).map(x=>`<div class="bx ${x.tone}">${two(x)}</div>`).join("")}</div>${o.x?`<p class="ax" style="margin:7px 0 0;text-align:end">${inl(o.x)} →</p>`:""}`},
+hub(L,o){const A=L.map(item),k=Math.ceil(A.length/2),s=(x,c)=>`<div class="side ${c}">${x.map(y=>`<div class="bx ${y.tone}">${two(y)}</div>`).join("")}</div>`;return s(A.slice(0,k),"l")+`<div class="mid">${inl(o.center||"")}</div>`+s(A.slice(k),"r")},
+layers(L){const n=L.length;return L.map(item).map((o,i)=>`<div class="${o.tone}" style="--p:${Math.round(12+26*i/Math.max(1,n-1))}%">${two(o)}</div>`).join("")},
+curve(L,o){const ln=[],mk=[],zn=[];for(const s of L){let m;if(m=s.match(/^line\s*([^=]*?)\s*=\s*(.+)$/))ln.push({n:m[1].replace(/^:\s*/,""),p:nums(m[2])});else if(m=s.match(/^mark\s*:?\s*(-?[\d.]+)\s*,\s*(-?[\d.]+)\s*=\s*(.+)$/))mk.push({x:+m[1],y:+m[2],...item(m[3])});else if(m=s.match(/^zone\s*:?\s*(-?[\d.]+)\s*(?:to|–|-)\s*(-?[\d.]+)\s*=\s*(.+)$/))zn.push({a:+m[1],b:+m[2],...item(m[3])})}
+  const P=ln.flatMap(l=>l.p);if(!P.length)return "";const X=P.map(p=>p[0]),Y=P.map(p=>p[1]),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(0,...Y),y1=Math.max(...Y)*1.08||1;
+  const fx=x=>46+(x-x0)/(x1-x0||1)*378,fy=y=>262-(y-y0)/(y1-y0||1)*236,C=["var(--ct)","var(--red)","var(--ok)","var(--warn)"];
+  const path=p=>{const q=p.map(([x,y])=>[fx(x),fy(y)]),n=q.length,g=[],m=[];for(let i=0;i<n-1;i++)g.push((q[i+1][1]-q[i][1])/((q[i+1][0]-q[i][0])||1));for(let i=0;i<n;i++)m.push(i===0?g[0]||0:i===n-1?g[n-2]||0:g[i-1]*g[i]<=0?0:2*g[i-1]*g[i]/(g[i-1]+g[i]));let d=`M${q[0]}`;for(let i=1;i<n;i++){const h=(q[i][0]-q[i-1][0])/3;d+=` C${q[i-1][0]+h},${q[i-1][1]+h*m[i-1]} ${q[i][0]-h},${q[i][1]-h*m[i]} ${q[i]}`}return d};
+  const ticks=(o.ticks||"").split(/;\s*/).filter(Boolean).map(t=>{const[v,n]=t.split(/\s*=\s*/);return `<text x="${fx(+v)}" y="281" text-anchor="middle">${esc(n||v)}</text>`}).join("");
+  let h=`<svg viewBox="0 0 440 ${ticks?310:292}" role="img" aria-label="${esc(plain(o.caption||"Curve"))}">`+zn.map(z=>`<rect x="${fx(z.a)}" y="22" width="${fx(z.b)-fx(z.a)}" height="240" fill="${tones[z.tone]||"var(--sun)"}" opacity=".2"/>`).join("")+`<path d="M46,18 V262 H430" fill="none" stroke="var(--mut)" stroke-width="2"/>`+ln.map((l,i)=>`<path d="${path(l.p)}" fill="none" stroke="${C[i%4]}" stroke-width="4" stroke-linecap="round"${i%2?' stroke-dasharray="9 7"':""}/>`).join("")+mk.map((m,i)=>`<circle cx="${fx(m.x)}" cy="${Math.min(fy(m.y),246)}" r="12" fill="var(--c)"/><text x="${fx(m.x)}" y="${Math.min(fy(m.y),246)+5}" text-anchor="middle" style="fill:#fff">${i+1}</text>`).join("")+ticks+`<text x="428" y="${ticks?304:284}" text-anchor="end">${esc(o.x||"")} →</text><text transform="translate(28 140) rotate(-90)" text-anchor="middle">${esc(o.y||"")} →</text></svg>`;
+  const k=[...(ln.length>1||ln[0].n?ln.map((l,i)=>l.n?`<li><i style="--k:${C[i%4]}"></i><span><b>${inl(l.n)}</b></span></li>`:""):[]),...zn.map(z=>`<li><i style="--k:${tones[z.tone]||"var(--sun)"}"></i><span><b>${inl(z.t)}</b>${z.d?`<small>. ${inl(z.d)}</small>`:""}</span></li>`),...mk.map((m,i)=>`<li><b>${i+1}</b><span><b>${inl(m.t)}</b>${m.d?`<small>. ${inl(m.d)}</small>`:""}</span></li>`)].join("");
+  return h+(k?`<ul class="key">${k}</ul>`:"")},
+};
+const WRAP={flow:()=>"flow",steps:n=>n>5?"steps long":"steps",loop:n=>n>6?"steps long":"loop",scale:()=>"scale",split:()=>"split",bars:()=>"bars",versus:n=>n===2?"cols two":"cols",timeline:()=>"tl",pyramid:()=>"pyr",stairs:()=>"stairs",balance:()=>"bal",matrix:()=>"",hub:()=>"hub",layers:()=>"lay",curve:()=>"curve"};
+const OPTS=/^(caption|center|x|y|up|down|unit|max|ticks|alt):\s*(.*)$/;
+function diagram(kind,lines){
+  const o={},L=[];for(let s of lines){s=s.trim();if(!s)continue;const m=s.match(OPTS);if(m){o[m[1]]=m[2];continue}L.push(s.replace(/^[-•]\s+/,""))}
+  if(kind==="loop"&&L.length>6)return fig(`<div class="dg steps long">${DG.steps(L)}</div><div class="ar top">↺ ${inl(o.center||"")}</div>`,o.caption);
+  return fig(`<div class="dg ${WRAP[kind](L.length)}" style="--n:${L.length}">${DG[kind](L,o)}</div>`,o.caption);
+}
+const fig=(h,c)=>`<figure>${h}${c?`<figcaption>${inl(c)}</figcaption>`:""}</figure>`;
+function cleanSvg(t){
+  const d=new DOMParser().parseFromString(t,"image/svg+xml"),r=d.documentElement;if(r.nodeName!=="svg"||$("parsererror",d))return "";
+  $$("script,foreignObject,iframe,image,animate,set",r).forEach(e=>e.remove());
+  [r,...$$("*",r)].forEach(e=>[...e.attributes].forEach(a=>{if(/^on/i.test(a.name)||(/href$/i.test(a.name)&&!/^#/.test(a.value))||/url\((?!#)/i.test(a.value))e.removeAttribute(a.name)}));
+  return new XMLSerializer().serializeToString(r);
+}
+
+/* ---------- read the course file ---------- */
+const META=/^([a-z]+):\s*(.*)$/;
+function parse(txt){
+  const L=txt.replace(/\r/g,"").replace(/<!-{2}[\s\S]*?-->/g,"").split("\n"),C={m:{},parts:[],mcq:[],open:[],probs:[]};let i=0,part=null,sec=null,out=null;
+  const put=(m,k,v)=>(m[k]??=[]).push(v),bad=(n,t)=>C.probs.push(`Line ${n+1}: ${t}`);
+  while(i<L.length&&!L[i].trim())i++;
+  if((L[i]||"").trim()==="---"){let last=null;for(i++;i<L.length&&L[i].trim()!=="---";i++){const m=L[i].match(META);if(m){put(C.m,m[1],m[2].trim());last=m[1]}else if(last&&/^\s+\S/.test(L[i])){const a=C.m[last];a[a.length-1]+=" "+L[i].trim()}}i++}
+  const meta=(o)=>{while(i<L.length){const m=L[i].match(META);if(!m)break;put(o,m[1],m[2].trim());i++}};
+  const need=()=>{if(!part){bad(i,"text before the first # part");part={t:"",m:{},intro:[],secs:[],cards:[]};C.parts.push(part);out=part.intro}};
+  const textBlock=(A)=>{const h=[];let u=null;const close=()=>{if(u){h.push("</"+u+">");u=null}};for(const s0 of A){const s=s0.trim();if(!s){close();continue}const b=s.match(/^(?:[-•]|(\d+)[.)])\s+(.*)$/);if(b){const k=b[1]?"ol":"ul";if(u!==k){close();h.push("<"+k+">");u=k}h.push("<li>"+inl(b[2])+"</li>")}else{close();h.push("<p>"+inl(s)+"</p>")}}close();return h.join("")};
+  while(i<L.length){
+    const at=i,s=L[i].trim();
+    if(!s){i++;continue}
+    if(/^# /.test(s)){part={t:s.slice(2).trim(),m:{},intro:[],secs:[],cards:[]};C.parts.push(part);sec=null;out=part.intro;i++;while(i<L.length&&!L[i].trim())i++;meta(part.m);part.review=(part.m.type||[])[0]==="review";continue}
+    need();
+    if(/^## /.test(s)){sec={t:s.slice(3).trim(),m:{},out:[]};part.secs.push(sec);out=sec.out;i++;meta(sec.m);continue}
+    if(/^###+ /.test(s)){out.push("<h4>"+inl(s.replace(/^#+ /,""))+"</h4>");i++;continue}
+    if(s.startsWith("```")){const a=[];for(i++;i<L.length&&!L[i].trim().startsWith("```");i++)a.push(L[i]);i++;out.push("<pre><code>"+esc(a.join("\n"))+"</code></pre>");continue}
+    if(s.startsWith(":::")){
+      const m=s.match(/^:::\s*([\w-]+)\s*(.*)$/);if(!m){bad(at,"a closing ::: with nothing open");i++;continue}
+      const A=[];for(i++;i<L.length&&L[i].trim()!==":::";i++){if(/^:::\s*\w/.test(L[i].trim())){bad(at,`block "${m[1]}" is never closed with :::`);i--;break}A.push(L[i])}
+      if(i>=L.length)bad(at,`block "${m[1]}" is never closed with :::`);i++;
+      const k=m[1].toLowerCase(),arg=m[2].trim(),pn=C.parts.length;
+      if(DG[k]){CUR=Math.max(0,pn-1);const h=diagram(k,A);out.push(h);if(arg==="fast")part.fig=h}
+      else if(k==="svg"){const c=(A.find(x=>/^caption:/.test(x.trim()))||"").trim().replace(/^caption:\s*/,"");const v=cleanSvg(A.filter(x=>!/^caption:/.test(x.trim())).join("\n").trim());if(!v)bad(at,"the svg block is not valid SVG");else{const h=fig(`<div class="raw">${v}</div>`,c);out.push(h);if(arg==="fast")part.fig=h}}
+      else if(k==="scene"){C.scene=cleanSvg(A.join("\n").trim());if(!C.scene)bad(at,"the scene block is not valid SVG")}
+      else if(["def","trap","remember","example"].includes(k))out.push(`<div class="box2 ${k}"><b class="k" data-k="${k}"></b>${textBlock(A)}</div>`);
+      else if(k==="check"){const qa=[];for(const x of A){const y=x.trim();if(/^Q:\s/.test(y))qa.push([y.slice(3),""]);else if(/^A:\s/.test(y)&&qa.length)qa[qa.length-1][1]=y.slice(3);else if(y&&qa.length)qa[qa.length-1][1]+=" "+y}(part.check??=[]).push(...qa)}
+      else if(k==="card"){const B=A.map(x=>x.trim()).filter(Boolean),q=B.shift()||"",r=B.filter(x=>x.startsWith("! ")).map(x=>x.slice(2));part.cards.push({lv:/^must/i.test(arg)?"must":"likely",q,h:textBlock(B.filter(x=>!x.startsWith("! "))),r})}
+      else if(k==="mcq"){const q={p:+arg||pn,q:"",o:[],e:""};for(const x of A){const y=x.trim();if(/^[-*]\s/.test(y))q.o.push([y.slice(2),y[0]==="*"]);else if(/^why:\s/i.test(y))q.e=y.slice(4).trim();else if(y)q.q+=(q.q?" ":"")+y}if(q.o.filter(x=>x[1]).length!==1||q.o.length<2)bad(at,"this question needs options with exactly one * right answer");else C.mcq.push(q)}
+      else if(k==="open"){const B=A.map(x=>x.trim()).filter(Boolean);C.open.push({p:+arg||pn,q:B.shift()||"",h:textBlock(B)})}
+      else bad(at,`unknown block "${k}"`);
+      continue}
+    if(s.startsWith("|")){const R=[];while(i<L.length&&L[i].trim().startsWith("|")){R.push(L[i].trim());i++}
+      const cells=r=>r.replace(/^\|/,"").replace(/\|$/,"").split(/(?<!\\)\|/).map(c=>c.trim().replace(/\\\|/g,"|")),H=cells(R[0]),B=R.slice(/^[|\s:-]+$/.test(R[1]||"")?2:1).map(cells),st=H.length>3||(H.length===3&&B.some(r=>r.some(c=>c.length>60)));
+      if(B.some(r=>r.length!==H.length))bad(at,"a table row has a different number of cells than its header");
+      out.push(`<div class="tw"><table${st?' class="stack"':""}><thead><tr>${H.map(c=>`<th>${inl(c)}</th>`).join("")}</tr></thead><tbody>${B.map(r=>"<tr>"+H.map((h,j)=>`<td data-l="${esc(plain(h))}">${inl(r[j]||"")}</td>`).join("")+"</tr>").join("")}</tbody></table></div>`);continue}
+    if(/^(?:[-•]|\d+[.)])\s/.test(s)){let h="",st=[];const re=/^(\s*)(?:([-•])|(\d+)[.)])\s+(.*)$/;while(i<L.length){const m=L[i].match(re);if(!m)break;const d=m[1].length,k=m[2]?"ul":"ol";while(st.length&&d<st[st.length-1][0]){h+="</li></"+st.pop()[1]+">"}if(!st.length||d>st[st.length-1][0]){h+="<"+k+">";st.push([d,k])}else h+="</li>";h+="<li>"+inl(m[4]);i++}while(st.length)h+="</li></"+st.pop()[1]+">";out.push(h);continue}
+    out.push("<p>"+inl(s)+"</p>");i++;
+  }
+  return C;
+}
+
+/* ---------- scenes ---------- */
+const BODY={brain:[180,44,1],head:[180,44,1],eyes:[196,66,1],eye:[196,66,1],ear:[146,68,0],nose:[180,74,1],mouth:[180,88,0],teeth:[180,88,0],throat:[180,116,0],neck:[180,116,0],thyroid:[180,116,0],shoulder:[226,146,1],lungs:[150,172,0],lung:[150,172,0],chest:[180,160,0],heart:[192,180,1],liver:[156,222,0],stomach:[200,224,1],kidneys:[206,250,1],kidney:[206,250,1],pancreas:[184,238,1],spine:[180,240,0],gut:[180,272,0],belly:[180,272,0],bladder:[180,304,1],womb:[180,300,0],hip:[216,304,1],arm:[100,222,0],elbow:[97,238,0],hand:[86,326,0],hands:[86,326,0],blood:[262,238,1],skin:[268,270,1],bone:[262,210,1],thigh:[154,366,0],muscle:[154,366,0],muscles:[154,366,0],leg:[154,366,0],knee:[206,404,1],shin:[206,440,1],foot:[150,496,0],feet:[150,496,0],toe:[212,502,1],toes:[212,502,1]};
+const ROOMS={chimney:[276,52],attic:[180,92],roof:[180,92],bedroom:[62,156],bathroom:[204,156],living:[62,256],livingroom:[62,256],kitchen:[204,256],hall:[62,356],door:[62,356],cellar:[204,356],basement:[204,356],garden:[336,330]};
+const pin=(x,y,n,r=17)=>`<a href="#p${n}" aria-label="Part ${n}"><circle class="pin" cx="${x}" cy="${y}" r="${r}" fill="${COL[(n-1)%10]}" stroke="#fff" stroke-width="3"/><text x="${x}" y="${y+6}" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">${n}</text></a>`;
+function drawScene(C,P){
+  const kind=((C.m.scene||[])[0]||"road").toLowerCase(),key=p=>((p.m.place||[])[0]||"").toLowerCase().replace(/^(the|a)\s+/,"").replace(/\s+/g,"");
+  const alt=`role="img" aria-label="${esc(T("Map of the course with numbered places"))}"`;
+  if(C.scene)return C.scene;
+  if(kind==="none")return "";
+  if(kind==="body"){
+    const A=P.map((p,i)=>({n:i+1,a:BODY[key(p)]||[180,150+i*34,i%2]})),sd=[A.filter(x=>!x.a[2]),A.filter(x=>x.a[2])];let pins="";
+    sd.forEach((S,k)=>{S.sort((a,b)=>a.a[1]-b.a[1]);const ys=S.map(x=>x.a[1]);for(let r=0;r<60;r++)for(let j=1;j<ys.length;j++)if(ys[j]-ys[j-1]<42){const d=(42-(ys[j]-ys[j-1]))/2;ys[j-1]-=d;ys[j]+=d}const up=Math.min(0,...ys.map(y=>y-24)),dn=Math.max(0,...ys.map(y=>y-506));S.forEach((x,j)=>{const y=ys[j]-up-dn,X=k?334:26;pins+=`<path d="M${X},${y} L${x.a[0]},${x.a[1]}" stroke="#ffd84d" stroke-width="2.5"/><circle cx="${x.a[0]}" cy="${x.a[1]}" r="5.5" fill="#ffd84d" stroke="#1b2a52" stroke-width="1.5"/>${pin(X,y,x.n)}`})});
+    const F="#c6d5ee";return `<svg viewBox="0 0 360 530" ${alt}><g fill="none" stroke="${F}" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="27" d="M122,152 L100,236 L88,318 M238,152 L260,236 L272,318"/><path stroke-width="42" d="M157,310 L154,404 L152,478 M203,310 L206,404 L208,478"/></g><g fill="${F}"><ellipse cx="180" cy="62" rx="38" ry="44"/><rect x="164" y="96" width="32" height="34"/><path d="M122,138 Q180,112 238,138 Q236,216 224,252 Q232,300 226,324 H134 Q128,300 136,252 Q124,216 122,138z"/><ellipse cx="146" cy="496" rx="25" ry="11"/><ellipse cx="214" cy="496" rx="25" ry="11"/></g><path d="M150,46 Q152,25 180,24 Q208,25 210,46 Q205,55 180,54 Q155,55 150,46z" fill="#e9a3a9"/><path d="M180,25 V53 M163,31 Q170,38 162,45 M197,31 Q190,38 198,45" stroke="#b76a73" stroke-width="2" fill="none"/><g fill="#1b2a52"><circle cx="166" cy="67" r="4"/><circle cx="194" cy="67" r="4"/></g><path d="M170,86 Q180,93 190,86" stroke="#1b2a52" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M170,148 Q142,152 140,206 Q156,210 170,200z M190,148 Q218,152 220,206 Q204,210 190,200z" fill="#9fc3dd"/><path d="M192,196 Q176,182 180,172 Q187,163 193,172 Q200,163 206,172 Q209,182 192,196z" fill="#d84c4c"/><path d="M140,212 Q168,205 190,216 Q176,236 142,232z" fill="#a5604a"/><path d="M196,214 Q212,212 212,228 Q206,242 190,238 Q200,230 196,214z" fill="#e0a45c"/><path d="M152,254 H208 Q216,262 208,270 H152 Q144,278 152,286 H208 Q216,294 206,300 H164" fill="none" stroke="#d99aa0" stroke-width="9" stroke-linecap="round"/>${pins}</svg>`}
+  if(kind==="house"){
+    const used={};const pins=P.map((p,i)=>{const a=ROOMS[key(p)]||ROOMS[["attic","bedroom","bathroom","living","kitchen","hall","cellar","garden","chimney"][i%9]],k=a.join();const o=used[k]=(used[k]||0)+1;return pin(a[0]+(o-1)*38,a[1],i+1)}).join("");
+    return `<svg viewBox="0 0 372 450" ${alt}><path d="M0,438 H372" stroke="#7fb48a" stroke-width="12"/><rect x="262" y="34" width="28" height="70" fill="#b0705c"/><path d="M180,22 L18,134 H342z" fill="#d8694f"/><path d="M180,54 L82,122 H278z" fill="#f7e3c4"/><rect x="36" y="134" width="288" height="298" fill="#fbf3e4"/><g stroke="#1b2a52" stroke-width="4" fill="none"><path d="M36,134 V432 H324 V134 M36,232 H324 M36,332 H324 M180,134 V432"/></g><g><rect x="150" y="98" width="28" height="20" fill="#c99b63"/><rect x="196" y="92" width="22" height="26" fill="#a97b48"/><rect x="92" y="196" width="76" height="24" rx="6" fill="#8fb1e6"/><rect x="92" y="182" width="22" height="18" rx="5" fill="#fff" stroke="#8fb1e6" stroke-width="3"/><path d="M238,194 H306 Q304,222 284,222 H256 Q240,222 238,194z" fill="#9fd3d6"/><path d="M298,194 V172 Q298,164 288,166" stroke="#5f8d92" stroke-width="4" fill="none"/><rect x="88" y="290" width="82" height="30" rx="8" fill="#e59a86"/><rect x="82" y="300" width="14" height="22" rx="5" fill="#d07b66"/><rect x="164" y="300" width="12" height="22" rx="5" fill="#d07b66"/><rect x="236" y="286" width="76" height="36" rx="3" fill="#b9c6d8"/><rect x="254" y="268" width="32" height="18" rx="4" fill="#5b6c8c"/><path d="M262,262 q4,-7 0,-13 M276,262 q4,-7 0,-13" stroke="#8b97ad" stroke-width="3" fill="none"/><rect x="104" y="356" width="44" height="74" rx="4" fill="#6a8f5f"/><circle cx="139" cy="395" r="4" fill="#ffd84d"/><rect x="236" y="392" width="34" height="36" fill="#c99b63"/><rect x="274" y="378" width="34" height="50" fill="#a97b48"/><rect x="330" y="384" width="12" height="52" fill="#8a6442"/><circle cx="336" cy="362" r="30" fill="#6fae7c"/></g>${pins}</svg>`}
+  if(kind==="wheel"){
+    const n=P.length,a=i=>-Math.PI/2+i*2*Math.PI/n,X=(t,r)=>(180+r*Math.cos(t)).toFixed(1)+","+(180+r*Math.sin(t)).toFixed(1);
+    return `<svg viewBox="0 0 360 360" ${alt}><circle cx="180" cy="180" r="176" fill="#fff"/>`+P.map((p,i)=>{const m=(a(i)+a(i+1))/2,ic=(p.m.icon||[])[0];return `<a href="#p${i+1}" aria-label="Part ${i+1}"><path class="pin" d="M${X(a(i),58)} L${X(a(i),166)} A166,166 0 ${n<2?1:0} 1 ${X(a(i+1)-.0001,166)} L${X(a(i+1)-.0001,58)} A58,58 0 ${n<2?1:0} 0 ${X(a(i),58)}z" fill="${COL[i%10]}" stroke="#fff" stroke-width="5"/><text text-anchor="middle" x="${(180+112*Math.cos(m)).toFixed(1)}" y="${(180+112*Math.sin(m)+(ic?-6:11)).toFixed(1)}" font-size="${ic?34:30}" font-weight="800" fill="#fff">${ic?esc(ic):i+1}</text>${ic?`<text text-anchor="middle" x="${(180+112*Math.cos(m)).toFixed(1)}" y="${(180+112*Math.sin(m)+20).toFixed(1)}" font-size="20" font-weight="800" fill="#fff">${i+1}</text>`:""}</a>`}).join("")+`</svg>`}
+  const n=P.length,g=n>7?62:74,H=g*n+46,x=i=>i%2?262:98,y=i=>44+i*g;let d=`M180,0 C180,20 ${x(0)},12 ${x(0)},${y(0)}`;for(let i=1;i<n;i++)d+=` C${x(i-1)},${y(i-1)+g*.62} ${x(i)},${y(i)-g*.62} ${x(i)},${y(i)}`;d+=` C${x(n-1)},${y(n-1)+34} 180,${H-22} 180,${H}`;
+  return `<svg viewBox="0 0 360 ${H}" ${alt}><path d="${d}" fill="none" stroke="#3d4f80" stroke-width="40" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#ffd84d" stroke-width="3" stroke-dasharray="13 12"/>`+P.map((p,i)=>{const ic=(p.m.icon||[])[0],X=x(i),Y=y(i);return ic?`<a href="#p${i+1}" aria-label="Part ${i+1}"><circle class="pin" cx="${X}" cy="${Y}" r="29" fill="#fff" stroke="${COL[i%10]}" stroke-width="5"/><text x="${X}" y="${Y+10}" text-anchor="middle" font-size="29">${esc(ic)}</text></a>${pin(X+(i%2?33:-33),Y-15,i+1,14)}`:pin(X,Y,i+1,25)}).join("")+"</svg>";
+}
+
+/* ---------- words on the page, replaceable with "label: English = Translation" ---------- */
+let LB={};const T=(s,...a)=>{let r=LB[s]||s;a.forEach((v,i)=>{r=r.replace("{"+i+"}",v)});return r};
+const clock=m=>Math.floor(m/60)+":"+String(m%60).padStart(2,"0"),hours=m=>{const h=Math.round(m/30)/2;return m<60?T("{0} minutes",m):T("{0} hours",h)};
+const load=k=>{try{return JSON.parse(localStorage.getItem(k)||"{}")||{}}catch(e){return{}}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const rnd=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h^=h>>>13;return(h>>>0)/4294967296}};
+function mix(q){if(q.o.some(o=>/\b(above|both|neither|none of|all of)\b/i.test(o[0])))return q.o;const a=[...q.o],r=rnd(q.q);for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const secBits=s=>s.t.replace(/^\d+\.\d+\s+/,"");
+
+function render(C,view,links){
+  const m1=(k,d="")=>(C.m[k]||[])[0]||d,ms=k=>C.m[k]||[];LB={};ms("label").forEach(l=>{const k=l.indexOf(" = ");if(k>0)LB[l.slice(0,k).trim()]=l.slice(k+3).trim()});
+  document.documentElement.lang=m1("lang","en");if(m1("dir"))document.documentElement.dir=m1("dir");
+  const title=m1("title","Study guide"),P=C.parts.filter(p=>!p.review),R=C.parts.find(p=>p.review),id="eft:"+slug(title)+":",fast=view==="fast",pm=(p,k)=>(p.m[k]||[])[0]||"";
+  const nsec=P.reduce((s,p)=>s+p.secs.length,0),cards=P.flatMap(p=>p.cards),must=cards.filter(c=>c.lv==="must").length;
+  document.title=title+(fast?" · "+T("fast track"):" · "+T("study guide"));
+  const mapMin=10,revMin=+(R?pm(R,"minutes"):0)||0;let t=mapMin;const when=P.map(p=>{const a=t;t+=+pm(p,"minutes")||0;return[a,t]}),total=t+revMin;
+  const place=p=>{const x=pm(p,"label")||pm(p,"place");return x.charAt(0).toUpperCase()+x.slice(1)},col=i=>COL[i%10],A=(l,t)=>l?`<a href="${esc(l)}">${t}</a>`:t;
+  const scene=drawScene(C,P),stops=f=>`<div class="stops">${P.map((p,i)=>`<a class="stop" href="#p${i+1}" style="--c:${col(i)}"><b>${i+1}${place(p)?" · "+esc(place(p)):""}</b><i>${inl(p.t)}</i><span>${f(p,i)}</span></a>`).join("")}</div>`;
+  const hero=f=>`<div class="hero${scene?"":" noscene"}">${scene?`<div class="scene">${scene}</div>`:""}<div>${stops(f)}</div></div>`;
+  const has=A=>A.some(s=>s.includes('class="src"')),src=has(C.parts.flatMap(p=>fast?p.cards.flatMap(c=>[c.h,...c.r.map(inl),p.fig||""]):[...p.intro,...p.secs.flatMap(s=>s.out)]));
+  const head=(p,i)=>`<div class="ptitle"><span class="no">${p.review?"✓":i+1}</span><h2>${inl(p.t)}</h2></div>`;
+  const srcBtn=src?`<button class="btn" id="src" type="button" aria-pressed="false">${T("Show slide numbers")}</button>`:"";
+  const foot=`<footer class="band foot"><div class="wrap"><p>${m1("course")?T("Made from: {0}.",esc(m1("course")))+" ":""}${T("“Must know” and “Likely in the exam” are a best guess from what the material stresses, not knowledge of the exam.")}${m1("notice")?" "+inl(m1("notice")):""}</p>${m1("credit","yes")==="no"?"":`<p>${T("Made with {0}, a free skill for Claude and ChatGPT.",`<a href="${REPO}">exam-fast-track</a>`)}</p>`}</div></footer>`;
+  let h;
+  if(fast){
+    const fm=Math.round(cards.length*4.5/30)*30||30;
+    h=`<header class="band top"><div class="wrap"><h1>${inl(title)}: ${T("fast track")}</h1><p class="sub">${T("{0} question cards, {1} of them “Must know”. About {2}.",cards.length,must,m1("fasttime")||hours(fm))} ${T("Read a part, then turn on quiz mode and test yourself.")} ${nsec?A(links.guide,T("The full study guide explains every part.")):""}</p>${hero(p=>T("{0} cards",p.cards.length))}<div class="ctrl"><button class="btn" id="quiz" type="button" aria-pressed="false">${T("Quiz mode")}</button><button class="btn" id="onlymust" type="button" aria-pressed="false">${T("Must know only")}</button><button class="btn" id="onlynew" type="button" aria-pressed="false">${T("Hide what I know")}</button>${srcBtn}<div class="meter"><div class="bar"><i id="fill"></i></div><small id="count"></small></div></div></div></header>
+<nav class="scroll" aria-label="${T("Parts")}">${P.map((p,i)=>`<a href="#p${i+1}">${i+1} ${inl(p.t)}</a>`).join("")}</nav><main>${P.map((p,i)=>`<section class="band part ${i%2?"alt":""}" id="p${i+1}" style="--c:${col(i)}"><div class="wrap">${head(p,i)}${pm(p,"story")?`<p class="story">${inl(pm(p,"story"))}</p>`:""}${p.cards.length?"":`<p class="note">${T("No cards in this part.")}</p>`}${p.fig?`<div class="body">${p.fig}</div>`:""}<div class="grid">${p.cards.map(c=>`<article class="card ${c.lv}"><span class="pill">${c.lv==="must"?T("Must know"):T("Likely")}</span><h3>${inl(c.q)}</h3><span class="tap">${T("Say the answer, then tap it.")}</span><div class="ans">${c.h}${c.r.map(r=>`<p class="rem">${inl(r)}</p>`).join("")}</div><label class="known"><input type="checkbox" data-id="${esc(slug(c.q))}"> ${T("I know this")}</label></article>`).join("")}</div></div></section>`).join("")}</main>${foot}`;
+  }else{
+    const qh=C.mcq.map((q,i)=>`<div class="q" data-id="${esc(slug(q.q))}" data-p="${q.p}"><h4>${i+1}. ${inl(q.q)}</h4><div class="opts">${mix(q).map(o=>`<button type="button" data-ok="${+o[1]}">${inl(o[0])}</button>`).join("")}</div><p class="why" aria-live="polite" hidden>${inl(q.e)} <a href="#p${q.p}">${T("Back to part {0}",q.p)}</a></p></div>`).join("");
+    const secs=(p,i)=>p.intro.join("")+p.secs.map((s,j)=>{const x=`s${p.review?"r":i+1}-${j+1}`;return `<div class="sec" id="${x}"><h3><span class="t">${p.review?"":`${i+1}.${j+1} `}${inl(secBits(s))}</span>${p.review?"":`<label class="done"><input type="checkbox" data-id="${esc(slug(p.t+" "+s.t))}"> ${T("studied")}</label>`}</h3>${s.out.join("")}</div>`}).join("");
+    const chk=p=>p.check?`<div class="check"><h3>${T("Check yourself")}</h3>${p.check.map(([q,a])=>`<details><summary>${inl(q)}</summary><p>${inl(a)}</p></details>`).join("")}</div>`:"";
+    const day=`<li><time>0:00–${clock(mapMin)}</time><span>${T("Look at the picture and read the story below it")}</span></li>`+P.map((p,i)=>`<li><time>${clock(when[i][0])}–${clock(when[i][1])}</time><span><b>${inl(p.t)}</b> (${T("{0} minutes",when[i][1]-when[i][0])})</span></li>`).join("")+(R?`<li><time>${clock(t)}–${clock(total)}</time><span><b>${inl(R.t)}</b></span></li>`:"");
+    h=`<header class="band top"><div class="wrap"><h1>${inl(title)}: ${T("the study guide")}</h1><p class="sub">${inl(m1("idea"))}</p>${hero(p=>inl(pm(p,"words")))}<div class="ctrl">${srcBtn}<div class="meter"><div class="bar"><i id="fill"></i></div><small id="count"></small></div></div></div></header>
+<nav class="scroll" aria-label="${T("Parts")}"><a href="#plan">${T("Plan")}</a><a href="#map">${T("Memory map")}</a>${P.map((p,i)=>`<a href="#p${i+1}">${i+1} ${inl(p.t)}</a>`).join("")}${R?`<a href="#rev">${inl(R.t)}</a>`:""}${C.mcq.length?`<a href="#test">${T("Test")}</a>`:""}</nav><main>
+<section class="band" id="plan"><div class="wrap facts"><div><h2 class="plain">${T("Your {0}",hours(total))}</h2><ol class="day">${day}</ol><p class="note">${T("This is pure study time. Take a 10-minute break after every second part.")}${cards.length?" "+T("Short on time? Do the {0} first.",A(links.fast,T("fast track cards"))):""}</p></div><div>${ms("exam").length||ms("missing").length?`<h2 class="plain">${T("The exam")}</h2><ul>${ms("exam").map(x=>`<li>${inl(x)}</li>`).join("")}${ms("missing").map(x=>`<li><b>${T("Not in this guide:")}</b> ${inl(x)}</li>`).join("")}</ul>`:""}<h2 class="plain" style="margin-top:26px">${T("How to study a part")}</h2><ol><li>${T("Read the story and the yellow box.")}</li><li>${T("Read the sections. Stop at each picture and explain it aloud.")}</li><li>${T("Tick “studied” only if you can say it without looking.")}</li><li>${T("Answer “Check yourself” before you open the answers.")}</li></ol></div></div></section>
+<section class="band alt" id="map"><div class="wrap"><h2 class="plain">${T("The memory map")}</h2><p>${T("Every idea in the course is here once, in {0} branches. Read it once now. After each part, hide the cues, say them aloud, then tap to check.",nsec)}</p><button class="btn" id="hide" type="button" aria-pressed="false">${T("Hide the cues")}</button><div class="map">${P.map((p,i)=>`<div class="branch" style="--c:${col(i)}"><a href="#p${i+1}">${i+1} · ${inl(p.t)}${place(p)?`<small>${esc(place(p))}</small>`:""}</a><ul>${p.secs.map((s,j)=>`<li><a href="#s${i+1}-${j+1}">${inl((s.m.short||[])[0]||secBits(s))}</a><span class="cue">${inl((s.m.cue||[])[0]||"")}</span></li>`).join("")}</ul></div>`).join("")}</div>${ms("line").length?`<h2 class="plain" style="margin-top:38px">${T("The story in {0} lines",ms("line").length)}</h2><ol>${ms("line").map(x=>`<li>${inl(x)}</li>`).join("")}</ol>`:""}</div></section>
+${P.map((p,i)=>`<section class="band part ${i%2?"alt":""}" id="p${i+1}" style="--c:${col(i)}"><div class="wrap">${head(p,i)}<p class="time">${[place(p)&&esc(place(p)),`${clock(when[i][0])}–${clock(when[i][1])}`,pm(p,"from")&&inl(pm(p,"from"))].filter(Boolean).join(" · ")}</p><div class="body">${pm(p,"story")?`<p class="story">${inl(pm(p,"story"))}</p>`:""}${pm(p,"asks")?`<div class="ask"><b>${T("Likely in the exam")}</b>${inl(pm(p,"asks"))}</div>`:""}${secs(p,i)}${chk(p)}</div></div></section>`).join("")}
+${R||C.mcq.length||C.open.length?`<section class="band part ${P.length%2?"alt":""}" id="rev" style="--c:#24418f"><div class="wrap">${R?head(R):""}<div class="body">${R?(pm(R,"story")?`<p class="story">${inl(pm(R,"story"))}</p>`:"")+secs(R):""}${C.mcq.length?`<div class="sec" id="test"><h3><span class="t">${T("{0} test questions",C.mcq.length)}</span></h3><p>${T("Tap one answer. The right one and the reason appear at once.")}</p><div class="score"><span id="score"></span><button class="btn" id="again" type="button">${T("Start again")}</button></div>${qh}<div class="weak" id="weak" hidden></div></div>`:""}${C.open.length?`<div class="sec" id="open"><h3><span class="t">${T("{0} open questions",C.open.length)}</span></h3><p>${T("Answer aloud or on paper for 5 minutes, then open the plan and compare.")}</p>${C.open.map(q=>`<details><summary>${inl(q.q)}</summary>${q.h}</details>`).join("")}</div>`:""}</div></div></section>`:""}</main>${foot}`;
+  }
+  $("#app").innerHTML=h;
+  const K={def:T("Definition"),trap:T("Easy to mix up"),remember:T("Remember"),example:T("Example")};$$("[data-k]").forEach(e=>{e.textContent=K[e.dataset.k]});
+  const B=document.body,tog=(id,cls,fn)=>{const b=$("#"+id);if(b)b.addEventListener("click",()=>{const on=B.classList.toggle(cls);b.setAttribute("aria-pressed",on);fn&&fn(on,b)})};
+  tog("src","showsrc",(on,b)=>{b.textContent=T(on?"Hide slide numbers":"Show slide numbers")});
+  const key=id+(fast?"known":"studied"),st=load(key),bx=$$(fast?".known input":".done input");
+  const up=()=>{const v=bx.filter(b=>!fast||!B.classList.contains("onlymust")||b.closest(".must")),d=v.filter(b=>b.checked).length;$("#fill").style.width=(v.length?d/v.length*100:0)+"%";$("#count").textContent=T(fast?"{0} of {1} cards known":"{0} of {1} sections studied",d,v.length)};
+  bx.forEach(b=>{const c=b.closest(fast?".card":".sec");b.checked=!!st[b.dataset.id];c.classList.toggle("isdone",b.checked);b.addEventListener("change",()=>{st[b.dataset.id]=b.checked;c.classList.toggle("isdone",b.checked);save(key,st);up()})});up();
+  if(fast){
+    const acts=on=>$$(".ans").forEach(a=>{on?(a.tabIndex=0,a.setAttribute("role","button"),a.setAttribute("aria-label",T("Show the answer"))):(a.removeAttribute("tabindex"),a.removeAttribute("role"),a.removeAttribute("aria-label"))});
+    tog("quiz","quiz",on=>{$$(".card.open").forEach(c=>c.classList.remove("open"));acts(on)});tog("onlymust","onlymust",up);tog("onlynew","onlynew");
+    $$(".ans").forEach(a=>{const o=()=>{if(B.classList.contains("quiz")){a.closest(".card").classList.add("open");a.removeAttribute("aria-label")}};a.addEventListener("click",o);a.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();o()}})});
+  }else{
+    tog("hide","hidecue",(on,b)=>{b.textContent=T(on?"Show the cues":"Hide the cues");$$(".cue.open").forEach(c=>c.classList.remove("open"))});$$(".cue").forEach(c=>c.addEventListener("click",()=>c.classList.toggle("open")));
+    if(C.mcq.length){const mk=id+"test";let an=load(mk);const Q=$$(".q"),show=()=>{let a=0,r=0;const wrong={};Q.forEach(q=>{const bs=$$("button",q),p=an[q.dataset.id],on=Number.isInteger(p)&&!!bs[p];bs.forEach((b,i)=>{b.disabled=on;b.classList.toggle("yes",on&&b.dataset.ok==="1");b.classList.toggle("no",on&&i===p&&b.dataset.ok!=="1")});$(".why",q).hidden=!on;if(on){a++;if(bs[p].dataset.ok==="1")r++;else wrong[q.dataset.p]=(wrong[q.dataset.p]||0)+1}});
+      $("#score").textContent=a?T("{0} right out of {1} answered ({2} in all)",r,a,Q.length):T("0 of {0} answered",Q.length);const w=$("#weak"),W=Object.entries(wrong).sort((x,y)=>y[1]-x[1]);w.hidden=a<Q.length||!W.length;w.innerHTML=`<b>${T("Study these parts again:")}</b> `+W.map(([p,n])=>`<a href="#p${p}">${p} ${P[p-1]?inl(P[p-1].t):""}</a> (${T("{0} wrong",n)})`).join(", ")};
+      Q.forEach(q=>$$("button",q).forEach((b,i)=>b.addEventListener("click",()=>{an[q.dataset.id]=i;save(mk,an);show()})));$("#again").addEventListener("click",()=>{an={};save(mk,an);show()});show()}
+  }
+}
+
+/* ---------- page maker: what you see when this file holds no course yet ---------- */
+const fold=t=>t.replace(/<\//g,"<\\/").replace(/<!-{2}/g,"<\\!--"),unfold=t=>t.replace(/<\\\//g,"</").replace(/<\\!--/g,"<!"+"--"); // never write a raw comment opener in this script: browsers would not find its end
+function bake(txt,view){const C=parse(txt),t=(C.m.title||["Study"])[0];const o=JSON.stringify({view,fast:"fast-track.html",guide:"study-guide.html"});
+  return SHELL.replace('<script id="course" type="text/plain"><\/script>',()=>'<script id="course" type="text/plain">\n'+fold(txt)+'\n<\/script>').replace(/<script id="options" type="application\/json">[\s\S]*?<\/script>/,()=>`<script id="options" type="application/json">${o}<\/script>`).replace(/<title>[\s\S]*?<\/title>/,()=>`<title>${esc(plain(t))} · ${view==="fast"?"fast track":"study guide"}</title>`)}
+function maker(){
+  document.title="Page maker · exam-fast-track";
+  $("#app").innerHTML=`<header class="band top"><div class="wrap"><h1>Make your study pages</h1><p class="sub">Paste the course file your AI wrote, or drop it here. You get two pages: the fast track cards and the full study guide. Everything happens in your browser. Nothing is uploaded.</p></div></header><main class="band maker"><div class="wrap"><label for="txt"><b>Course file</b></label><textarea id="txt" spellcheck="false" placeholder="---&#10;title: My course&#10;---&#10;# First part&#10;..."></textarea><div id="probs"></div><div class="ctrl"><input type="file" id="file" accept=".md,.txt,text/plain,text/markdown" multiple aria-label="Choose course files"><button class="btn" data-v="fast" type="button">Save the fast track</button><button class="btn" data-v="guide" type="button">Save the study guide</button><button class="btn" id="look" type="button">Look at the guide here</button></div><p class="note">Keep both files in the same folder so their links work. To get back to this page, reload it.</p></div></main><footer class="band foot"><div class="wrap">Part of <a href="${REPO}">exam-fast-track</a>, a free skill for Claude and ChatGPT.</div></footer>`;
+  const tx=$("#txt"),pr=()=>{const C=parse(tx.value),p=[...C.probs];if(tx.value.trim()&&!C.parts.length)p.push("No parts found. A part starts with a line like: # Name of the part");$("#probs").innerHTML=p.length?`<div class="probs"><b>Fix these first:</b><ul>${p.slice(0,12).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"";return p.length||!tx.value.trim()};
+  const files=async F=>{const A=[...F].sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));tx.value=(await Promise.all(A.map(f=>f.text()))).join("\n\n");pr()};
+  tx.addEventListener("input",pr);$("#file").addEventListener("change",e=>files(e.target.files));
+  document.addEventListener("dragover",e=>e.preventDefault());document.addEventListener("drop",e=>{e.preventDefault();if(e.dataTransfer.files.length)files(e.dataTransfer.files)});
+  $$("[data-v]").forEach(b=>b.addEventListener("click",()=>{if(pr())return;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([bake(tx.value,b.dataset.v)],{type:"text/html"}));a.download=b.dataset.v==="fast"?"fast-track.html":"study-guide.html";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}));
+  $("#look").addEventListener("click",()=>{if(pr())return;render(parse(tx.value),"guide",{});scrollTo(0,0)});
+}
+const raw=unfold($("#course").textContent);let opt={};try{opt=JSON.parse($("#options").textContent)}catch(e){}
+const local=l=>!l?"":/^https?:/.test(l)||location.protocol==="file:"||opt.linked?l:"";
+if(raw.trim()){const C=parse(raw);render(C,opt.view||"guide",{fast:local(opt.fast),guide:local(opt.guide)});window.EFT={problems:C.probs,parts:C.parts.length,mcq:C.mcq.length};if(location.hash){const e=document.getElementById(location.hash.slice(1));e&&e.scrollIntoView()}}
+else maker();
+})();
+</script>
+</body>
+</html>
