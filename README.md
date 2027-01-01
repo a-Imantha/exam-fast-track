@@ -11,6 +11,8 @@ A free skill for **Claude** and **ChatGPT**. It reads every slide, works out wha
 
 Both pages are single files. They work on a phone, offline, with no account.
 
+**Try it now, nothing to install:** [tap through the cards](https://a-imantha.github.io/exam-fast-track/examples/sleep/fast-track.html) · [open the study guide](https://a-imantha.github.io/exam-fast-track/examples/sleep/study-guide.html)
+
 ## Get started
 
 Paste this into Claude Code or Codex:
@@ -58,7 +60,7 @@ The AI does not draw. It picks one of 15 types and writes the words. So nothing 
 
 ## See a finished example
 
-[`examples/sleep`](examples/sleep) holds four small sample lectures about sleep and the two pages made from them. Download [fast-track.html](examples/sleep/fast-track.html) and [study-guide.html](examples/sleep/study-guide.html) and open them in your browser. The lectures were written for this repo.
+[`examples/sleep`](examples/sleep) holds four small sample lectures about sleep and the two pages made from them. Open the [fast track](https://a-imantha.github.io/exam-fast-track/examples/sleep/fast-track.html) and the [study guide](https://a-imantha.github.io/exam-fast-track/examples/sleep/study-guide.html). The lectures were written for this repo.
 
 ## How it works
 
@@ -71,7 +73,7 @@ lectures ──► extract.py ──► text with slide numbers ──► the AI
 - **The AI writes one plain text file.** You can read it, correct it and keep it. [The format](skills/exam-fast-track/references/format.md) fits on a few screens.
 - **A script checks it** and stops on mistakes: two right answers, a missing slide number, a card that is too long.
 - **The page design is fixed**, in [one HTML file](skills/exam-fast-track/assets/page.html). That is why Claude and ChatGPT give pages that look the same.
-- **No script allowed?** Open that same HTML file by itself. It turns into a page maker: paste the course file, save both pages.
+- **No script allowed?** The same HTML file, opened by itself, is a [page maker](https://a-imantha.github.io/exam-fast-track/maker.html): paste the course file, save both pages. It runs in your browser and uploads nothing.
 
 The reader opens PDF, PowerPoint, Word, text and pictures. It also gets the pictures, charts and old Windows drawings out of slides, and it says so if something could not be opened.
 

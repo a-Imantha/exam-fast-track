@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: git config --global --add safe.directory "*"
       - run: python -m unittest discover tests
-      - run: python skills/exam-fast-track/scripts/build.py examples/sleep/course --out examples/sleep
+      - run: python skills/exam-fast-track/scripts/build.py examples/sleep/course --out examples/sleep --linked
       - name: The pages in the repo are up to date
         run: git diff --exit-code -- examples
   pages:

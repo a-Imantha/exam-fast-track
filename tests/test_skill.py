@@ -91,6 +91,19 @@ class Page(unittest.TestCase):
         self.assertNotIn("<!--", self.page[self.page.rindex("<script>"):])
 
 
+class Website(unittest.TestCase):
+    def test_links_lead_somewhere(self):
+        site = "https://a-imantha.github.io/exam-fast-track/"
+        for f in ("README.md", "index.html", "maker.html", "skills/exam-fast-track/references/apps.md"):
+            text = rd(*f.split("/"))
+            for u in re.findall(re.escape(site) + r"([\w/.-]*\w)", text) + re.findall(r'(?:href|src)="(?!https?:|#)([^"]+)"', text if f.endswith(".html") else ""):
+                self.assertTrue(os.path.exists(os.path.join(ROOT, u)), "%s points to %s" % (f, u))
+
+    def test_sample_pages_link_to_each_other(self):
+        for f in ("fast-track.html", "study-guide.html"):
+            self.assertIn('"linked": true', rd("examples", "sleep", f))
+
+
 class Skill(unittest.TestCase):
     md = rd("skills", "exam-fast-track", "SKILL.md")
 

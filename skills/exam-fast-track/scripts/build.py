@@ -5,6 +5,7 @@
   python3 build.py WORK_FOLDER --check          only check
   python3 build.py WORK_FOLDER --out DIR        write the pages somewhere else
   python3 build.py WORK_FOLDER --guide-url URL --fast-url URL    links between two hosted pages
+  python3 build.py WORK_FOLDER --linked         both pages go into one folder of a website
 
 WORK_FOLDER holds one or more .md files. They are joined in name order. Files that
 start with "_" are notes and are skipped. Python 3.8+, no packages to install.
@@ -393,6 +394,8 @@ def write(lines, C, a):
             continue
         both = C["sum"]["cards"] and C["sum"]["sections"]
         opt = dict(view=view, fast=(a.fast_url or "fast-track.html") if both else "", guide=(a.guide_url or "study-guide.html") if both else "")
+        if a.linked:
+            opt["linked"] = True
         out = page.replace(slot, '<script id="course" type="text/plain">\n' + safe + "\n</script>", 1)
         out = out.replace('<script id="options" type="application/json">{}</script>',
                           '<script id="options" type="application/json">' + json.dumps(opt).replace("</", "<\\/") + "</script>", 1)
@@ -411,6 +414,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--fast-url", default="")
     ap.add_argument("--guide-url", default="")
+    ap.add_argument("--linked", action="store_true")
     a = ap.parse_args()
     a.out = a.out or (a.work if os.path.isdir(a.work) else os.path.dirname(os.path.abspath(a.work)))
     lines = read(a.work)

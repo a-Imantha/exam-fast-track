@@ -10,7 +10,7 @@ Say which app you used, what you asked, and what came out. If a page looks wrong
 
 ```bash
 python3 -m unittest discover tests
-python3 skills/exam-fast-track/scripts/build.py examples/sleep/course --out examples/sleep
+python3 skills/exam-fast-track/scripts/build.py examples/sleep/course --out examples/sleep --linked
 node tests/pages.mjs examples/sleep/fast-track.html examples/sleep/study-guide.html --maker skills/exam-fast-track/assets/page.html examples/sleep/course
 ```
 
@@ -33,6 +33,7 @@ Rules that keep this useful:
 | `skills/exam-fast-track/assets/page.html` | the page itself, and the page maker |
 | `.claude-plugin/`, `.codex-plugin/`, `.agents/`, `plugin.json` | settings for the app stores |
 | `tools/` | makes the demo, the sample lectures and the ZIP files |
+| `index.html`, `maker.html` | the small website with the live demo |
 
 ## Release
 
