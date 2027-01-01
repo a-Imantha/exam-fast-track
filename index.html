@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>exam-fast-track: your lectures, exam ready</title>
+<meta name="description" content="A free skill for Claude and ChatGPT. Give it your lecture files, get quiz cards and a study guide you can learn from tonight.">
+<meta property="og:title" content="exam-fast-track: your lectures, exam ready"><meta property="og:description" content="Quiz cards, a memory map and a plan by the clock. A free skill for Claude and ChatGPT.">
+<meta property="og:image" content="https://a-imantha.github.io/exam-fast-track/media/social.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.svg">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10151f);--ink:light-dark(#18213a,#eef1fa);--mut:light-dark(#4d5875,#aab4cf);--line:light-dark(#dfe4f2,#2b3550);--panel:light-dark(#f4f6fc,#182030)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+.top{background:#1b2a52;color:#fff}.w{max-width:940px;margin:0 auto;padding:44px 20px}h1{font-size:clamp(34px,7vw,58px);line-height:1.28;letter-spacing:-.02em;margin:0 0 14px}h1 mark{background:#ffd84d;color:#18213a;border-radius:8px;padding:0 .14em}
+.top p{color:#d3dbf5;max-width:34em;margin:0 0 24px;font-size:20px}.go{display:flex;flex-wrap:wrap;gap:12px}.go a{padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff}.go a.main{background:#ffd84d;border-color:#ffd84d;color:#18213a}a:focus-visible,button:focus-visible{outline:3px solid #ffd84d;outline-offset:3px}
+img{max-width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}h2{font-size:28px;letter-spacing:-.01em;margin:44px 0 10px}a{color:light-dark(#24418f,#a9bdff)}
+.copy{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.copy code{flex:1;min-width:0;overflow-wrap:anywhere;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace}.copy button{font:700 15px inherit;font-family:inherit;padding:9px 16px;border-radius:999px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:16px}footer .w{padding:24px 20px}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><h1>Your lectures, <mark>exam&nbsp;ready</mark></h1><p>Give your AI the lecture files. Get two study pages you can learn from tonight. A free skill for Claude and ChatGPT.</p>
+<div class="go"><a class="main" href="examples/sleep/fast-track.html">Tap through the cards</a><a href="examples/sleep/study-guide.html">Open the study guide</a><a href="https://github.com/a-Imantha/exam-fast-track">See it on GitHub</a></div></div></header>
+<main class="w"><img src="media/demo.gif" width="960" height="540" alt="48 slides turn into a study guide with a memory map, quiz cards and a practice test">
+<h2>Set it up with one sentence</h2><p>Paste this into Claude Code or Codex. For the Claude app and ChatGPT, see the <a href="https://github.com/a-Imantha/exam-fast-track#get-started">install table</a>.</p>
+<div class="copy"><code id="c">Set up https://github.com/a-Imantha/exam-fast-track for me. Read install.md first and follow it.</code><button type="button" id="b">Copy</button></div>
+<h2>Your chat cannot run scripts?</h2><p>Let the AI write the course file, then paste it into the <a href="maker.html">page maker</a>. It builds both pages in your browser. Nothing is uploaded.</p>
+<h2>Good to know</h2><p>The sample course about sleep was written for this project. “Must know” is a best guess from the slides, not knowledge of your exam.</p></main>
+<footer><div class="w">Free and open, MIT license. Made by <a href="https://github.com/a-Imantha">Imantha Ahangama</a>.</div></footer>
+<script>document.getElementById("b").onclick=async e=>{const t=document.getElementById("c");try{await navigator.clipboard.writeText(t.textContent);e.target.textContent="Copied"}catch{getSelection().selectAllChildren(t)}setTimeout(()=>e.target.textContent="Copy",1800)}</script>
+</body></html>

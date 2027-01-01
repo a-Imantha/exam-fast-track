@@ -31,7 +31,7 @@ This is the case in ChatGPT's normal Chat, and in Claude with code execution tur
 1. Read the lectures the student attached. Ask for them in parts if they are too many.
 2. Write the course file following format.md. Send it in **one code block** that starts with the `---` line. Put a fence of four backticks around it, because the text may hold three. If it is too long for one answer, split it between parts and number the blocks.
 3. Tell the student:
-   - Open `page.html` from the skill's `assets` folder in a browser. It is also in the repository: https://github.com/a-Imantha/exam-fast-track, folder `skills/exam-fast-track/assets`.
+   - Open the page maker: https://a-imantha.github.io/exam-fast-track/maker.html. It runs in the browser and uploads nothing. Without internet, open `page.html` from the skill's `assets` folder instead. It is the same page.
    - Paste the block, or all blocks one after another. Press the button to make the pages.
    - Save both pages.
 4. The page lists mistakes in the file. If the student sends them to you, correct only those lines.

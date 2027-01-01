@@ -4,7 +4,7 @@ description: Turns lecture files (PDF, PowerPoint, Word, notes, photos of slides
 license: MIT
 compatibility: Works in Claude (app with code execution, Claude Code) and ChatGPT (Work mode, Codex). Scripts need Python 3.8+ and no packages. Without a place to run code, use the page maker in assets/page.html.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   homepage: https://github.com/a-Imantha/exam-fast-track
 ---
 

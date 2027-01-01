@@ -1,6 +1,6 @@
 {
   "name": "exam-fast-track",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Turns lecture files into two interactive study pages for an exam: a fast track of quiz cards, and a study guide with a timed plan, a memory map, simple diagrams and a practice test.",
   "author": {
     "name": "Imantha Ahangama",
