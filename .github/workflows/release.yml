@@ -1,0 +1,21 @@
+name: release
+# Makes a release with both ZIP files when a new version number reaches main.
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release this version, if it is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v="v$(jq -r .version plugin.json)"
+          if gh release view "$v" >/dev/null 2>&1; then echo "$v is out already"; exit 0; fi
+          python3 -m unittest discover tests
+          python3 tools/make_zips.py
+          gh release create "$v" dist/*.zip --target "$GITHUB_SHA" --title "$v" --notes "**Claude app**: upload \`exam-fast-track-claude.zip\` as a skill. **ChatGPT**: Plugins → Add ZIP file → \`exam-fast-track-chatgpt.zip\`, then use Work mode. What is new: see CHANGELOG.md."

@@ -1,0 +1,41 @@
+{
+  "name": "exam-fast-track",
+  "version": "1.0.0",
+  "description": "Turns lecture files into two interactive study pages for an exam: a fast track of quiz cards, and a study guide with a timed plan, a memory map, simple diagrams and a practice test.",
+  "author": {
+    "name": "Imantha Ahangama",
+    "url": "https://github.com/a-Imantha"
+  },
+  "homepage": "https://github.com/a-Imantha/exam-fast-track",
+  "repository": "https://github.com/a-Imantha/exam-fast-track",
+  "license": "MIT",
+  "keywords": [
+    "exam",
+    "study",
+    "flashcards",
+    "quiz",
+    "revision",
+    "education"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Exam fast track",
+    "shortDescription": "Lectures into study pages",
+    "longDescription": "Give it your lecture files. It reads every slide, works out what is likely to be asked, and makes two interactive pages: a fast track of quiz cards for the last hours, and a study guide with a timed plan, a memory map, simple diagrams, check questions and a practice test. Both pages are single files that work offline on a phone or laptop. In ChatGPT, use Work mode or Codex, because the normal Chat cannot run the scripts inside a plugin. \"Must know\" is a best guess from what the slides stress, not knowledge of your exam.",
+    "developerName": "Imantha Ahangama",
+    "category": "Education",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/a-Imantha/exam-fast-track",
+    "defaultPrompt": [
+      "Make study pages from my lecture files. I have 8 hours.",
+      "My exam is tomorrow. Make only the fast track cards from these slides.",
+      "Add this new lecture to my study pages."
+    ],
+    "brandColor": "#1b2a52",
+    "composerIcon": "./media/icon.png",
+    "logo": "./media/icon.png"
+  }
+}
